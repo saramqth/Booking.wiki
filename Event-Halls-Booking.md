@@ -5,8 +5,9 @@
 Infographic
 
 ### ToC
-1.[About The Administration](https://github.com/saramqth/Booking/wiki/About-The-Administration)
-2.
+1. [About The Administration](https://github.com/saramqth/Booking/wiki/About-The-Administration)
+
+2. []()
 3.
 4.
 5.
