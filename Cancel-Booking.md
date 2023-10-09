@@ -1,1 +1,1 @@
-[Next](https://github.com/saramqth/Booking/wiki/Request-Additions-for-Booking)->
+[Next](https://github.com/saramqth/Booking/wiki/Additional-Requests)->
