@@ -6,4 +6,4 @@
 
 [Event Supplies Request Form](https://github.com/saramqth/Booking/wiki/Event-Supplies-Request-Form)
 
-[Next]()->
+[Next](https://github.com/saramqth/Booking/wiki/Publishing-Event-Content)->
