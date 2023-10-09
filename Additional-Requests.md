@@ -8,6 +8,9 @@ If you want to request additional orders for your reservation or event, you can 
 
 ![image](https://github.com/saramqth/Booking/blob/main/original-A68334F1-852F-4D6E-878F-1A7C77960E05.jpeg)
 
+_This interface show all the forms that user can use to request additional orders._
+
+> When requesting aditional orders you can do the following
 
 
 
