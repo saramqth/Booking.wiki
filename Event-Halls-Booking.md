@@ -6,8 +6,7 @@ Infographic
 
 ### ToC
 1. [About The Administration](https://github.com/saramqth/Booking/wiki/About-The-Administration)
-
-2. []()
+2. [View Events Content](https://github.com/saramqth/Booking/wiki/View-Events-Content)
 3.
 4.
 5.
