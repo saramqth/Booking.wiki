@@ -6,4 +6,4 @@ The "**Event Halls Booking Software**" is an integrated application that enables
 ### Example
 
 
-[Next](https://github.com/saramqth/Booking/wiki/Determine-User-Tybe)->
+[Next](https://github.com/saramqth/Booking/wiki/About-The-Administration)->
