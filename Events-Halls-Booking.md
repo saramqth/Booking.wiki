@@ -12,7 +12,7 @@ Infographic
 5.
 6.
 7.
-8.[Additional Requests](https://github.com/saramqth/Booking/wiki/Additional-Requests)
+8. [Additional Requests](https://github.com/saramqth/Booking/wiki/Additional-Requests)
 9.
 10.
 11.
