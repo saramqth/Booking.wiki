@@ -37,4 +37,5 @@ _this use-case explain the process of requesting an additional order_
 exp
 
 
-<<[Back](https://github.com/saramqth/Booking/wiki/Cancel-Booking)  [ToC](https://github.com/saramqth/Booking/wiki/Events-Halls-Booking)  [Next](https://github.com/saramqth/Booking/wiki/Publishing-Event-Content)>>
+<<[Back](https://github.com/saramqth/Booking/wiki/Cancel-Booking) | [ToC](https://github.com/saramqth/Booking/wiki/Events-Halls-Booking) 
+| [Next](https://github.com/saramqth/Booking/wiki/Publishing-Event-Content)>>
