@@ -15,6 +15,7 @@ Infographic
 8.
 9.
 10.
+11.
 
 
 [Next](https://github.com/saramqth/Booking/wiki/About-The-Administration)->
