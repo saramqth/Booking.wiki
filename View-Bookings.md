@@ -2,4 +2,4 @@
 
 [Search](https://github.com/saramqth/Booking/wiki/View-Bookings-by-Search)
 
-[Next]()->
+[Next](https://github.com/saramqth/Booking/wiki/Request-Booking)->
