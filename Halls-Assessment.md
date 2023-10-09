@@ -1,1 +1,1 @@
-[Next](https://github.com/saramqth/Booking/wiki/Reference)->
+[Next](https://github.com/saramqth/Booking/wiki/FAQs-and-Contact-Info)->
