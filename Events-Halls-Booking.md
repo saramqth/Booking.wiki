@@ -5,7 +5,9 @@
 Infographic
 
 ## ToC
+
 **All Stackholders**
+
 1. [About The Administration](https://github.com/saramqth/Booking/wiki/About-The-Administration)
 2. [View Events Content](https://github.com/saramqth/Booking/wiki/View-Events-Content)
 3. faq and contact info
@@ -17,13 +19,13 @@ Infographic
 6. request booking
 7. cancel booking
 8. [Additional Requests](https://github.com/saramqth/Booking/wiki/Additional-Requests)
-9. halls asesmint
+9. Halls Assessment
 
 **Volunteer**
 
 10. determine user type
 11. request volunteering
-12. halls a
+12. Halls Assessment
 
 **Staff**
 
@@ -33,9 +35,12 @@ Infographic
 **Manager**
 
 15. view bookings
-16. halss
+16. Halls Assessment
 17. reject bookings
 18. view statistics
+
+
+***
 
 
 [Next](https://github.com/saramqth/Booking/wiki/About-The-Administration)->
