@@ -11,10 +11,10 @@ Infographic
 1. [About The Administration](https://github.com/saramqth/Booking/wiki/About-The-Administration)
 2. [View Events Content](https://github.com/saramqth/Booking/wiki/View-Events-Content)
 3. [FAQs and Contact Info](https://github.com/saramqth/Booking/wiki/FAQs-and-Contact-Info)
+4. determine user type
 
 **User**
 
-4. determine user type
 5. view bookings
 6. request booking
 7. cancel booking
@@ -23,7 +23,6 @@ Infographic
 
 **Volunteer**
 
-10. determine user type
 11. request volunteering
 12. Halls Assessment
 
