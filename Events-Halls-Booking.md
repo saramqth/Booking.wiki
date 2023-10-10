@@ -40,7 +40,6 @@ Infographic
 18. view statistics
 
 
-***
 
 
 [Next](https://github.com/saramqth/Booking/wiki/About-The-Administration)->
