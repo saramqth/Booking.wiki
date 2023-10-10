@@ -4,7 +4,7 @@
 ## Detealied Overview
 Infographic
 
-## ToC
+## Table of Content
 
 **All Stackholders**
 
