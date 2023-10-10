@@ -1,10 +1,10 @@
-### Summary
+## Summary
 **"Events Halls booking"** software is a comprehensive system that serves diffrent stackholders facilitate the process of booking a hall for your event while also offering tools tailored to your booking and event planning needs.
 
-### Detealied Overview
+## Detealied Overview
 Infographic
 
-### ToC
+## ToC
 **All Stackholders**
 1. [About The Administration](https://github.com/saramqth/Booking/wiki/About-The-Administration)
 2. [View Events Content](https://github.com/saramqth/Booking/wiki/View-Events-Content)
