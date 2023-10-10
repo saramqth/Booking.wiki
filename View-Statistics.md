@@ -6,6 +6,9 @@ This will show you the **Statistics** of the reservations.
 
 _It's 1 step to view the **Statistics**._
 
+# Example 
+<img src="https://github.com/saramqth/Booking/assets/143884744/6067ee99-3851-4986-8972-ee12003fe364.jpeg" width="400">
+
 
 
 [Next](https://github.com/saramqth/Booking/wiki/FAQs-and-Contact-Info)>>
