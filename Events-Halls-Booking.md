@@ -30,7 +30,7 @@ Infographic
 **Staff**
 
 13. view bookings
-14. bookings confirmation
+14. confirming bookings
 
 **Manager**
 
