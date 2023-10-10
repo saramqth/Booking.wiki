@@ -1,1 +1,1 @@
-[Next]()>>
+[Next](https://github.com/saramqth/Booking/wiki/Bookings-Rejecting)>>
