@@ -10,7 +10,7 @@ Infographic
 
 1. [About The Administration](https://github.com/saramqth/Booking/wiki/About-The-Administration)
 2. [View Events Content](https://github.com/saramqth/Booking/wiki/View-Events-Content)
-3. faq and contact info
+3. [FAQs-and-Contact-Info](https://github.com/saramqth/Booking/wiki/FAQs-and-Contact-Info)
 
 **User**
 
