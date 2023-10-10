@@ -9,6 +9,12 @@ _It's 1 step to view the **Statistics**._
 # Example 
 <img src="https://github.com/saramqth/Booking/assets/143884744/6067ee99-3851-4986-8972-ee12003fe364.jpeg" width="400">
 
+*This what you will see.*
+
+* *Number of the reservations*
+* *Percentage in courses*
+* *Percentage in discussions*
+* *Percentage for other*
 
 
 [Next](https://github.com/saramqth/Booking/wiki/FAQs-and-Contact-Info)>>
