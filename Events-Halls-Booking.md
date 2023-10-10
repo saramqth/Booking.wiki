@@ -30,13 +30,13 @@ Infographic
 **Staff**
 
 13. view bookings
-14. confirm booking
+14. bookings confirmation
 
 **Manager**
 
 15. view bookings
 16. Halls Assessment
-17. reject bookings
+17. bookings rejecting
 18. view statistics
 
 
