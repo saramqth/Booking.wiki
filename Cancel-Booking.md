@@ -12,7 +12,7 @@ If you want **Cancel** your reservation or event, you can write it to delete.
 
 <img src="https://github.com/saramqth/Booking/assets/143884744/496a5a6a-e95d-4d95-820a-c9142113aecf.jpeg" width="400">
 
-This is an example for canciling a reservation:
+*This is an example for canciling a reservation:*
 
 1-*Select the request __"Body language"__.*
 
