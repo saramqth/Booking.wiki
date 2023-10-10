@@ -4,7 +4,7 @@ If you want to **request additional orders** for your reservation or event, you 
 
 
 ## Steps
-**1-** Click on the **"Request Booking Adittions"** header in the nevgation path
+**1-** Click on the **"Request Booking Adittions"** header in the navigation path
 
 **2-** Choose one of the **forms** to fill out
 
