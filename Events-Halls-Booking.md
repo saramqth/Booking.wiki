@@ -11,6 +11,7 @@ Infographic
 3. faq and contact info
 
 **User**
+
 4. determine user type
 5. view bookings
 6. request booking
@@ -19,13 +20,16 @@ Infographic
 9. halls asesmint
 
 **Volunteer**
+
 10. determine user type
 11. request volunteering
 12. halls a
 
 **Staff**
+
 13. view bookings
 14. confirm booking
+
 **Manager**
 
 15. view bookings
