@@ -4,4 +4,4 @@
 
 ### Example
 
-<- [Back](https://github.com/saramqth/Booking/wiki/Request-Booking-Adittions)
+<<[Back](https://github.com/saramqth/Booking/wiki/Request-Booking-Adittions)
