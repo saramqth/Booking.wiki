@@ -29,7 +29,7 @@ If you want to **request additional orders** for your reservation or event, you 
 
 you can simply click on it and fill it out
 
-<img src="https://github.com/saramqth/Booking/blob/main/Blank%20board%20(1).png" width="450">
+<img src="https://github.com/saramqth/Booking/blob/main/Flowchart.png" width="450">
 
 
 _this use-case explain the process of requesting an additional order_
