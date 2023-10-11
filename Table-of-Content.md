@@ -1,38 +1,64 @@
 **1. User**
+
 Determine User Type
+
 [View Events Content](https://github.com/saramqth/Booking/wiki/View-Events-Content)
+
 [About The Administration](https://github.com/saramqth/Booking/wiki/About-The-Administration)
+
 Halls Assessment
+
 View Bookings
+
 Request Booking
+
 Cancel Booking Request
+
 [Additional Requests](https://github.com/saramqth/Booking/wiki/Additional-Requests)
+
 Publshing Content
 
 
 **2. Volunteer**
+
 Determine User Type
+
 [View Events Content](https://github.com/saramqth/Booking/wiki/View-Events-Content)
+
 [About The Administration](https://github.com/saramqth/Booking/wiki/About-The-Administration)
+
 Halls Assessment
+
 Request Volunteering
 
 
 **3. Staff**
+
 Determine User Type
+
 [View Events Content](https://github.com/saramqth/Booking/wiki/View-Events-Content)
+
 [About The Administration](https://github.com/saramqth/Booking/wiki/About-The-Administration)
+
 View Bookings
+
 Confirming Bookings
 
 
 **4. Manager**
+
 Determine User Type
+
 [View Events Content](https://github.com/saramqth/Booking/wiki/View-Events-Content)
+
 [About The Administration](https://github.com/saramqth/Booking/wiki/About-The-Administration)
+
 Cancel Bookings
+
 Statistics
+
 Assessment
+
 View Bookings
 
 
