@@ -9,17 +9,19 @@ If you want **Cancel** your reservation or event, you can write it to delete.
 
 
 # Example
-<img src="https://github.com/saramqth/Booking/assets/143884744/3f28520e-e5fb-4228-8117-f6c5ebbd6dc1.jpeg" width="400">
+<img src="https://github.com/saramqth/Booking/assets/143884744/ecd220ad-379f-464f-883d-9a0813c94f64.jpeg" width="400">
 
 <img src="https://github.com/saramqth/Booking/assets/143884744/496a5a6a-e95d-4d95-820a-c9142113aecf.jpeg" width="400">
 
 *This is an example for canciling a reservation:*
 
-1-*Select the request __"Body language"__.*
+1-*Click the bottom "Delete reservation".*
 
-2-*Write the reason.*
+2-*Select the request __"Body language"__.*
 
-3-*Click "Send“.*
+3-*Write the reason.*
+
+4-*Click "Send“.*
 
 
 [Next](https://github.com/saramqth/Booking/wiki/Additional-Requests)>>
