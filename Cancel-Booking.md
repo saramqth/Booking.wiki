@@ -9,6 +9,7 @@ If you want **Cancel** your reservation or event, you can write it to delete.
 
 
 # Example
+<img src="https://github.com/saramqth/Booking/assets/143884744/3f28520e-e5fb-4228-8117-f6c5ebbd6dc1.jpeg" width="400">
 
 <img src="https://github.com/saramqth/Booking/assets/143884744/496a5a6a-e95d-4d95-820a-c9142113aecf.jpeg" width="400">
 
