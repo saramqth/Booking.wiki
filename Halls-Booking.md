@@ -4,39 +4,9 @@
 ## Detealied Overview
 Infographic
 
-## Table of Content
+## Example
 
-**All Stackholders**
 
-1. [About The Administration](https://github.com/saramqth/Booking/wiki/About-The-Administration)
-2. [View Events Content](https://github.com/saramqth/Booking/wiki/View-Events-Content)
-3. [FAQs and Contact Info](https://github.com/saramqth/Booking/wiki/FAQs-and-Contact-Info)
-4. determine user type
-
-**User**
-
-5. view bookings
-6. request booking
-7. cancel booking
-8. [Additional Requests](https://github.com/saramqth/Booking/wiki/Additional-Requests)
-9. Halls Assessment
-
-**Volunteer**
-
-11. request volunteering
-12. Halls Assessment
-
-**Staff**
-
-13. view bookings
-14. confirming bookings
-
-**Manager**
-
-15. view bookings
-16. Halls Assessment
-17. bookings rejecting
-18. view statistics
 
 
 
