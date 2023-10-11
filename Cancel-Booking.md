@@ -15,13 +15,13 @@ If you want to **cancel** your reservation or event, you can request to delete i
 
 *This is an example of canceling a reservation.*
 
-1-*Click the button "Delete reservation."*
+1-*Click the button "__Delete reservation.__"*
 
 2-*Select the option __"Body language"__.*
 
 3-*Write the reason.*
 
-4-*Click "Send".*
+4-*Click __"Send"__.*
 
 
 [Next](https://github.com/saramqth/Booking/wiki/Additional-Requests)>>
