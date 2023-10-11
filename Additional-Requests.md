@@ -21,8 +21,8 @@ If you want to **request additional orders** for your reservation or event, you 
 
 |[Hospitality Form]()|
 |-|
-|**[Supplies Entry and Exit Form](https://github.com/saramqth/Booking/wiki/Event-Supplies-Request-Form)**|
-|**[Adittions]()**|
+|**[Supplies Entry and Exit Form](https://github.com/saramqth/Booking/wiki/Supplies-Entry-and-Exit-Form)**|
+|**[Adittions Form]()**|
 |**[Volunteer Application Form](https://github.com/saramqth/Booking/wiki/Volunteer-Application-Form)**|
 |**[Advertisement Submission Form](https://github.com/saramqth/Booking/wiki/Advertisement-Submission-Form)**|
 
