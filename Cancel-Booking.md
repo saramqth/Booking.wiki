@@ -24,5 +24,5 @@ If you want to **cancel** your reservation or event, you can request to delete i
 4-*Click __"Send"__.*
 
 
-[Next](https://github.com/saramqth/Booking/wiki/Additional-Requests)>>
+[Next](https://github.com/saramqth/Booking/wiki/Request-Booking-Adittions)>>
 
