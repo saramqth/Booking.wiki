@@ -6,6 +6,8 @@ If you want to **request additional orders** for your reservation or event, you 
 ## Steps
 **1-** Click on the **"Request Booking Adittions"** header in the navigation path
 
+<img src="https://github.com/saramqth/Booking/blob/main/original-C10D0AD1-C0C1-4128-9742-86F6BC09A8E9.jpeg" width="400">
+
 **2-** Choose one of the **forms** to fill out
 
 <img src="https://github.com/saramqth/Booking/blob/main/original-A68334F1-852F-4D6E-878F-1A7C77960E05.jpeg" width="400">
