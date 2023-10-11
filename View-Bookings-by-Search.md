@@ -8,9 +8,18 @@ if you want to search for the hall name by __"search"__, you can simply write it
 
 # example
 
-<img src="https://github.com/saramqth/Booking/assets/143884744/4203cb21-dcbb-4c0a-82b5-5f4be42022c0
+<img src="https://github.com/saramqth/Booking/assets/143884744/4203cb21-dcbb-4c0a-82b5-5f4be42022c0.jpeg" width="400">
 
- <img src="https://github.com/saramqth/Booking/assets/143884744/e6b9d2e1-187c-4440-adaa-cab8bc329f16" width="400">
+
+*click on view resrvations*
+
+<img src="https://github.com/saramqth/Booking/assets/143884744/566651b4-284b-4623-812f-911bc8220fe2.jpeg" width="400">
+
+
+*choose **View Bookings by Search** to view the resrvation* 
+ 
+
+ <img src="https://github.com/saramqth/Booking/assets/143884744/e6b9d2e1-187c-4440-adaa-cab8bc329f16.jpeg" width="400">
 
 
 
