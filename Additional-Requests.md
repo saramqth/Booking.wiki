@@ -19,10 +19,13 @@ If you want to **request additional orders** for your reservation or event, you 
 * If your order **does not have a ready-made form**, you should use the **[Discussion Form](https://github.com/saramqth/Booking/wiki/Discussion-Form)** to write your order in detail.
 * If your order **has a ready-made form** like:
 
-|[Volunteer Application Form](https://github.com/saramqth/Booking/wiki/Volunteer-Application-Form)|
+|[Hospitality Form]()|
 |-|
+|**[Supplies Entry and Exit Form](https://github.com/saramqth/Booking/wiki/Event-Supplies-Request-Form)**|
+|**[Adittions]()**|
+|**[Volunteer Application Form](https://github.com/saramqth/Booking/wiki/Volunteer-Application-Form)**|
 |**[Advertisement Submission Form](https://github.com/saramqth/Booking/wiki/Advertisement-Submission-Form)**|
-|**[Event Supplies Request Form](https://github.com/saramqth/Booking/wiki/Event-Supplies-Request-Form)**|
+
 
 you can simply click on it and fill it out
 
@@ -37,5 +40,5 @@ _this use-case explain the process of requesting an additional order_
 exp
 
 
-<<[Back](https://github.com/saramqth/Booking/wiki/Cancel-Booking) | [ToC](https://github.com/saramqth/Booking/wiki/Events-Halls-Booking) 
+<<[Back](https://github.com/saramqth/Booking/wiki/Cancel-Booking) | [Table of Content](https://github.com/saramqth/Booking/wiki/Table-of-Content) 
 | [Next](https://github.com/saramqth/Booking/wiki/Publishing-Event-Content)>>
