@@ -14,7 +14,7 @@ Request Booking
 
 Cancel Booking Request
 
-[Additional Requests](https://github.com/saramqth/Booking/wiki/Additional-Requests)
+[Request Booking Adittions](https://github.com/saramqth/Booking/wiki/Request-Booking-Adittions)
 
 Publshing Content
 
