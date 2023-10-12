@@ -2,6 +2,8 @@
 
 Determine User Type
 
+[Log In](https://github.com/saramqth/Booking/wiki/Log-In)
+
 [View Events Content](https://github.com/saramqth/Booking/wiki/View-Events-Content)
 
 [About The Administration](https://github.com/saramqth/Booking/wiki/About-The-Administration)
@@ -22,6 +24,8 @@ Publshing Content
 **2. Volunteer**
 
 Determine User Type
+
+[Log In](https://github.com/saramqth/Booking/wiki/Log-In)
 
 [View Events Content](https://github.com/saramqth/Booking/wiki/View-Events-Content)
 
