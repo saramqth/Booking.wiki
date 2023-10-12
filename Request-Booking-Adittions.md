@@ -21,8 +21,8 @@ If you want to **request additional orders** for your reservation or event, you 
 
 
 **3.**
-* If your event is **discussion**, you need to fill the **pledge** in the `->` **[Discussion Form](https://github.com/saramqth/Booking/wiki/Discussion-Form)** `<-` 
-* If your order **has a ready-made form** like:
+* If your event is a **discussion** you must fill out the **pledge** in the `->` **[Discussion Form](https://github.com/saramqth/Booking/wiki/Discussion-Form)** `<-`  and then you can use any of the requsting forms you need if you want to.
+* If your event is **not a discussion** you can **skip** the discussion form and **choose any form** you want:
 
 |[Hospitality Form](https://github.com/saramqth/Booking/wiki/Hospitality-Form)|
 |-|
@@ -32,14 +32,12 @@ If you want to **request additional orders** for your reservation or event, you 
 |**[Advertisement Submission Form](https://github.com/saramqth/Booking/wiki/Advertisement-Submission-Form)**|
 
 
-you can simply click on it and fill it out
-
 **4.** Submit
 
 <img src="https://github.com/saramqth/Booking/blob/main/Flowchart.png" width="550">
 
 
-_this flow chart explain the process of requesting an additional order_
+_this flow chart explain the process of requesting an additional orders using forms_
 
 
 
@@ -47,8 +45,8 @@ _this flow chart explain the process of requesting an additional order_
 
 Request to repair the projector screen located in the hall
 1. Click on the **Request Booking Adittions** header in the navigation path
-2. Click on the **Discussion Form**
-> Since it does not have a ready-made form!
+2. Click on the **Adittions Form**
+> Since the request is not specific!
 3. Write your request in detail
 4. Submit
 
