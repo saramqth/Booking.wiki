@@ -1,5 +1,5 @@
 ### Summary
-In this form 
+In this form, you can write any **additional requests** you want freely
 
 ### Steps
 **1.** Click on the **Additions Form**
@@ -8,14 +8,14 @@ In this form
 
 _this interface show the forms avaible to the user_
 
-**2.** 
+**2.** Write your requests in detail
 
 **3.** Submit
 
 ### Example
 **1.** Click on the Additions Form
 
-**2.** 
+**2.** Write your requests in detail: "the hall's display screen is damaged, and i want it to be fixed befor the event"
 
 **3.** Submit
 
