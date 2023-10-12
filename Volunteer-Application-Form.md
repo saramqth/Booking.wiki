@@ -3,6 +3,7 @@ You can use this form to request volunteers for your event
 
 ### Steps
 **1.** Click on the **Volunteer Application Form**
+<img src="https://github.com/saramqth/Booking/blob/main/original-A68334F1-852F-4D6E-878F-1A7C77960E05.jpeg" width="400">
 
 **2.** Write the event name
 
