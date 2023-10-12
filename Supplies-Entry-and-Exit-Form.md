@@ -1,5 +1,5 @@
 ### Summary
-In this form you will fill in all the supplies you will enter and exit from the event hall
+You can use this form to **write all the supplies** you will need to **enter** and **exit** from the event hall
 
 ### Steps
 
@@ -29,5 +29,20 @@ _this interface show the Supplies Entry and Exit Form_
 **7.** Submit
 
 ### Example
+
+**1.** Click on the Supplies Entry and Exit Form
+
+**2.** Write the event name ""
+
+**3.** Choose the event date:
+
+**4.** Write the event time:
+
+**5.** Write the hall name ""
+
+**6.** Write the order describtion (supplies):
+
+**7.** Submit
+
 
 <<[Back](https://github.com/saramqth/Booking/wiki/Request-Booking-Adittions)
