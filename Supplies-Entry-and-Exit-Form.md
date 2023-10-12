@@ -7,12 +7,26 @@ In this form you will fill in all the supplies you will enter and exit from the 
 
 <img src="https://github.com/saramqth/Booking/blob/main/original-5FE06F5E-851E-4169-A592-9275A59EBB50.jpeg" width="400">
 
+_this interface show the forms avaible to the user_
 
-**2.** Write all the supplies you will need
+
+**2.** Write the **event name**
 
 <img src="https://github.com/saramqth/Booking/blob/main/original-329DB275-3E4A-4063-A1E7-D8940B2E5393.jpeg" width="400">
 
-**3.** Submit
+
+_this interface show the Supplies Entry and Exit Form_
+
+
+**3.** Choose the **event date**
+
+**4.** Write the **event time**
+
+**5.** Write the **hall name**
+
+**6.** Write the **order describtion** (supplies)
+
+**7.** Submit
 
 ### Example
 
