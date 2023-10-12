@@ -12,11 +12,23 @@ _this interface show the forms avaible to the user_
 
 **2.** Write the event **name**
 
+<img src="https://github.com/saramqth/Booking/blob/main/original-A09C6BD6-0591-4606-B468-CF1DCF173F7C.jpeg" width="400">
+
+_This interface shows the Advertisement Submission Form_
+
 **3.** Choose the event **date**
 
 **4.** Submit
 
 
 ### Example
+
+**1.** Click on the **Advertisement Submission Form**
+
+**2.** Write the event name ""
+
+**3.** Choose the event **date**
+
+**4.** Submit
 
 <<[Back](https://github.com/saramqth/Booking/wiki/Request-Booking-Adittions)
