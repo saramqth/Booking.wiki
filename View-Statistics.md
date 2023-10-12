@@ -20,4 +20,4 @@ _It's 1 step to view the **Statistics**._
 * *Percentage for other*
 
 
-[Next](https://github.com/saramqth/Booking/wiki/FAQs-and-Contact-Info)>>
+[Next](https://github.com/saramqth/Booking/wiki/Refrence)>>
