@@ -18,7 +18,8 @@ Cancel Booking Request
 
 [Request Booking Adittions](https://github.com/saramqth/Booking/wiki/Request-Booking-Adittions)
 
-Publshing Content
+[Publshing Content](https://github.com/saramqth/Booking/wiki/Publishing-Event-Content)
+
 
 
 **2. Volunteer**
@@ -36,6 +37,7 @@ Halls Assessment
 Request Volunteering
 
 
+
 **3. Staff**
 
 Determine User Type
@@ -47,6 +49,7 @@ Determine User Type
 View Bookings
 
 Confirming Bookings
+
 
 
 **4. Manager**
