@@ -63,7 +63,7 @@ Determine User Type
 
 Assessment
 
-View Bookings
+[View Bookings](https://github.com/saramqth/Booking/wiki/View-Bookings)
 
 
 
