@@ -59,7 +59,7 @@ Determine User Type
 
 [Cancel Bookings](https://github.com/saramqth/Booking/wiki/Cancel-Booking)
 
-Statistics
+[Statistics](https://github.com/saramqth/Booking/wiki/View-Statistics)
 
 Assessment
 
