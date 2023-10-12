@@ -3,7 +3,11 @@ If you want to request an order that does not have a ready-made form this **disc
 
 ### Steps
 **1.** Click on the **discussion form**
-https://github.com/saramqth/Booking/blob/main/original-B72B8DEF-6530-4BD8-9E3B-C5A70BD9053B.jpeg
+
+<img src="https://github.com/saramqth/Booking/blob/main/original-B72B8DEF-6530-4BD8-9E3B-C5A70BD9053B.jpeg" width="400">
+
+_this interface show the forms avaible to the user_
+
 
 **2.** Write down your order in detail
 
