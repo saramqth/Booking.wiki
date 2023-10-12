@@ -10,7 +10,7 @@ Determine User Type
 
 Halls Assessment
 
-View Bookings
+[View Bookings](https://github.com/saramqth/Booking/wiki/View-Bookings)
 
 Request Booking
 
@@ -46,7 +46,7 @@ Determine User Type
 
 [About The Administration](https://github.com/saramqth/Booking/wiki/About-The-Administration)
 
-View Bookings
+[View Bookings](https://github.com/saramqth/Booking/wiki/View-Bookings)
 
 Confirming Bookings
 
