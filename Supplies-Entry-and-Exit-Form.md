@@ -5,7 +5,7 @@ In this form you will fill in all the supplies you will enter and exit from the 
 
 **1.** Click on the **Supplies Entry and Exit Form**
 
-<img src="https://github.com/saramqth/Booking/blob/main/original-329DB275-3E4A-4063-A1E7-D8940B2E5393.jpeg" width="400">
+<img src="https://github.com/saramqth/Booking/blob/main/original-5FE06F5E-851E-4169-A592-9275A59EBB50.jpeg" width="400">
 
 
 **2.** Write all the supplies you will need
