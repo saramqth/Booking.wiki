@@ -9,7 +9,7 @@ for viewing:
 2. choose how you want to see booking  **View Bookings by Search**  or **View Bookings by Table**. 
 3. write the name of the event in the rectangle.
  
-to go back to **View Bookings by Table** [click here]()
+to go back to **View Bookings by Table** [click here](https://github.com/saramqth/Booking/wiki/View-Table-of-Bookings)
 
 
 # example
