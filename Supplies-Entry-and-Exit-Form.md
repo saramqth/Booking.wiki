@@ -32,15 +32,15 @@ _this interface show the Supplies Entry and Exit Form_
 
 **1.** Click on the Supplies Entry and Exit Form
 
-**2.** Write the event name ""
+**2.** Write the event name "Essential IT for Non-IT Executives"
 
-**3.** Choose the event date:
+**3.** Choose the event date: 17/10/2023
 
-**4.** Write the event time:
+**4.** Write the event time: from 10 am to 12 pm
 
-**5.** Write the hall name ""
+**5.** Write the hall name "Hall 201, Building A"
 
-**6.** Write the order describtion (supplies):
+**6.** Write the order describtion (supplies): Questionnaire papers, cards, camera
 
 **7.** Submit
 
