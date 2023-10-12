@@ -1,5 +1,5 @@
 ### Summary
-You can use this form to publish an Advertisement for your event
+You can use this form to **publish an Advertisement** for your event
 
 ### Steps
 
@@ -23,11 +23,11 @@ _This interface shows the Advertisement Submission Form_
 
 ### Example
 
-**1.** Click on the **Advertisement Submission Form**
+**1.** Click on the Advertisement Submission Form
 
-**2.** Write the event name ""
+**2.** Write the event name "Essential IT for Non-IT Executives"
 
-**3.** Choose the event **date**
+**3.** Choose the event date: 17/10/2023
 
 **4.** Submit
 
