@@ -21,7 +21,7 @@ If you want to **request additional orders** for your reservation or event, you 
 
 
 **3.**
-* If your order **does not have a ready-made form**, you should use the **[Discussion Form](https://github.com/saramqth/Booking/wiki/Discussion-Form)** to write your order in detail.
+* If your order **does not have a ready-made form**, you should use the `->` **[Discussion Form](https://github.com/saramqth/Booking/wiki/Discussion-Form)** `<-` to write your order in detail.
 * If your order **has a ready-made form** like:
 
 |[Hospitality Form](https://github.com/saramqth/Booking/wiki/Hospitality-Form)|
