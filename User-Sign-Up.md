@@ -4,6 +4,8 @@ When someone wants to **Sing in** to a platform or service for the first time, t
 
 ## Steps
 ![]()
+![sing up edt](https://github.com/saramqth/Booking/assets/143931293/6adc2634-a7fc-4c5c-8a05-6965d4729c39)
+
 1. Write your **Name**.
 2. Write your **University Email** address.
 3. Write the **Department** (institution)  you are studying in or graduated from.
