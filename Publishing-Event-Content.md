@@ -24,11 +24,11 @@ _Event Content  Publishing Page_
 
 ## Example
 
-1. Click on "نشر المحتوى".
-2. **Select** the **File** "C:\Users\fifi2\OneDrive\سطح المكتب\Be positive .pdf".
+1. Click on "نشر المحتوى" on the user's home page.
+2. Select the File "Sign_Language.pdf".
 3. Press the "رفع الملف" button.
 4. Wait until it becomes **100%**.
-5. Click on the "**نشر المحتوى**" button.
+5. Click on the "نشر المحتوى" button.
 
 
 
