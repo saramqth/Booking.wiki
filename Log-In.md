@@ -5,14 +5,14 @@ The login process is a security measure aimed at verifying the user's identity a
 
 ## Steps
 
-<img src="https://github.com/saramqth/Booking/assets/143931293/c83ea90c-3802-43ab-89e2-8d28f2b85fb0" width="400">
+<img src="https://github.com/saramqth/Booking/assets/143931293/c33f916d-3a0d-4e1f-9d66-930ae57bcc58" width="400">
 
 _Login page_
 1. write the **UserName** you previously set. 
 2. write the **Password** for this account. 
 3. Click on the "**تسجيل دخول**" button.
 
-> If you don't have an account, click on ->[Sign Up](https://github.com/saramqth/Booking/wiki/User-Sign-Up)<-
+> If you don't have an account, click on ->[**انشاء حساب**](https://github.com/saramqth/Booking/wiki/User-Sign-Up)<-
 
 ## Example
 ![]()
