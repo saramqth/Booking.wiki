@@ -4,7 +4,9 @@
 The login process is a security measure aimed at verifying the user's identity and ensuring that only authorized individuals can access the account.
 
 ## Steps
-![]()
+
+<img src="https://github.com/saramqth/Booking/assets/143931293/c83ea90c-3802-43ab-89e2-8d28f2b85fb0" width="400">
+
 _Login page_
 1. write the **UserName** you previously set. 
 2. write the **Password** for this account. 
