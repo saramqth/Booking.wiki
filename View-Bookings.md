@@ -1,10 +1,10 @@
 ## Summary
-At Umm Al-Qura University, there are many events that you can access through **Search** or see the **Table**.
+At Umm Al-Qura University, there are many events that you can be accessed either by  **Searching** or by viewing the **Event Schedule**.
 
 
 
 ## Steps
-1. Click on "**الاطلاع على الحجوزات**".
+**1.** Click on "**الاطلاع على الحجوزات**".
 
 <img src="https://github.com/saramqth/Booking/assets/143931293/6d525eaa-53d7-4619-974a-087313302890" width="400">
 
@@ -25,15 +25,16 @@ _Manager Home Page_
 
 
 
-2. **Choose** the way you want to use to **view the reservations**.
+**2.** **Choose** the way you want to use to **view the reservations**.
+
 <img src="https://github.com/saramqth/Booking/assets/143931293/85aba81e-4e6b-476a-8d6c-bc209c1a49c5" width="400">
 
 _View Booking Page_
 
 
-<img src="https://github.com/saramqth/Booking/assets/143931293/74682ef9-36fb-43ba-abde-7932221f88fa" width="80">
+<img src="https://github.com/saramqth/Booking/assets/143931293/74682ef9-36fb-43ba-abde-7932221f88fa" width="80"> 
 
- [Table](https://github.com/saramqth/Booking/wiki/View-Table-of-Bookings)
+[Event Schedule](https://github.com/saramqth/Booking/wiki/View-Table-of-Bookings)
 
 
 
