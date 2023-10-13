@@ -15,11 +15,8 @@ _Login page_
 > If you don't have an account, click on ->[**انشاء حساب**](https://github.com/saramqth/Booking/wiki/User-Sign-Up)<-
 
 ## Example
-![]()
-_Example of a login_
-
-
-
+1. write the Username "Fidaa". 
+2. write the Password "uqu2023". 
 
 
 
