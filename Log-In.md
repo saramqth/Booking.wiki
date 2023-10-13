@@ -16,7 +16,8 @@ _Login page_
 
 ## Example
 1. write the Username "Fidaa". 
-2. write the Password "uqu2023". 
+2. write the Password "uqu2023".
+3. Login "تسجيل دخول" 
 
 
 
