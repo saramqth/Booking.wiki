@@ -13,7 +13,7 @@ _Volunteer Home Page_
 _Request Volunteering Page_
 
 2. Choose the activity you want.
-3. Choose the communication method, either email or mobile number.
+3. Choose the communication way, either **Email** or **Mobile Phone**.
 4. Enter your email or mobile number based on the option you selected in step3.
 5. Click the "**ارسال**" button.
 
