@@ -12,7 +12,7 @@ _Login page_
 2. write the **Password** for this account. 
 3. Click on the "**تسجيل دخول**" button.
 
-> If you don't have an account, click on ->[**انشاء حساب**](https://github.com/saramqth/Booking/wiki/User-Sign-Up)<-
+> If you don't have an account, click on `->` [**انشاء حساب**](https://github.com/saramqth/Booking/wiki/User-Sign-Up) ``<-``
 
 ## Example
 1. write the User name "Fidaa". 
