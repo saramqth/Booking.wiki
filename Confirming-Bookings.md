@@ -3,7 +3,7 @@ This page will guide staff through the steps to successfully confirm user reques
 
 ### Steps
 
-**1.**clic on the "Confirming Bookings"
+**1.** clic on the "Confirming Bookings"
 
 
 
