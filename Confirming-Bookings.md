@@ -7,7 +7,7 @@ This page will guide staff through the steps to successfully confirm user reques
  <img src="https://img.youtube.com/vi/wlgvsRuR_zM/0.jpg" style="width:400%;">
 
 </a> </div>
-This video explains how to confirm a reservation
+           This video explains how to confirm a reservation
 
 ### Example
 
