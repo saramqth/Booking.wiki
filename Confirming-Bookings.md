@@ -10,7 +10,13 @@ This page will guide staff through the steps to successfully confirm user reques
 **This video explains how to confirm a reservation**
 
 ### Example
+This is an example of confirming a reservation:
 
+1-Click the button "confirming a reservation"
+
+2-Select the option "Body language course"
+
+3-click on the "check mark"
 
 
 
