@@ -13,6 +13,6 @@ _you can choose which assessment you want._
 2. assessment 2
 3. assessment 3
 
-if you want more explane [click here]()
+if you want more explane [click here](https://github.com/saramqth/Booking/wiki/Halls-Assessment)
 
 
