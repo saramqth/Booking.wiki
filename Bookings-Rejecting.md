@@ -17,7 +17,7 @@ This page will guide staff through the steps to rejecting user requests for rese
 ***
 
 <div align="left">
- <a href="https://www.youtube.com/watch?v= wDEI27eGuJo">
+ <a href="https://www.youtube.com/watch?v=wDEI27eGuJo">
  <img src="https://img.youtube.com/vi/wDEI27eGuJo/0.jpg" style="width:400%;">
 
 </a> </div>
