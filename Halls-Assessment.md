@@ -8,7 +8,19 @@ If you want to **Halls Assessment**, you can do it simply.
 # Example 
 <img src="https://github.com/saramqth/Booking/assets/143884744/02164b41-d621-4beb-b589-ab37572bab17" width="400">
 
-you can see:
+you can choose:
+* the name of the hall.
+* how clean is it 
+1. good 
+2. mediam
+3. bad
+* how good Air Conditioning
+1. good 
+2. mediam
+3. bad
+* note
+
+
 
 
 
