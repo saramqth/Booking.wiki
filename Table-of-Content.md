@@ -14,7 +14,7 @@ Determine User Type
 
 Request Booking
 
-Cancel Booking Request
+[Cancel Booking Request](https://github.com/saramqth/Booking/wiki/Cancel-Booking)
 
 [Request Booking Adittions](https://github.com/saramqth/Booking/wiki/Request-Booking-Adittions)
 
@@ -60,7 +60,7 @@ Determine User Type
 
 [About The Administration](https://github.com/saramqth/Booking/wiki/About-The-Administration)
 
-[Cancel Bookings](https://github.com/saramqth/Booking/wiki/Cancel-Booking)
+Cancel Bookings
 
 [Statistics](https://github.com/saramqth/Booking/wiki/View-Statistics)
 
