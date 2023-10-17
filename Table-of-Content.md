@@ -32,7 +32,7 @@ Determine User Type
 
 [About The Administration](https://github.com/saramqth/Booking/wiki/About-The-Administration)
 
-Halls Assessment
+[Halls Assessment](https://github.com/saramqth/Booking/wiki/Halls-Assessment)
 
 [Request Volunteering](https://github.com/saramqth/Booking/wiki/Request-Volunteering)
 
