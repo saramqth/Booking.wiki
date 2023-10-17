@@ -8,7 +8,7 @@ Determine User Type
 
 [About The Administration](https://github.com/saramqth/Booking/wiki/About-The-Administration)
 
-Halls Assessment
+[Halls Assessment](https://github.com/saramqth/Booking/wiki/Halls-Assessment)
 
 [View Bookings](https://github.com/saramqth/Booking/wiki/View-Bookings)
 
