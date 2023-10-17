@@ -64,7 +64,7 @@ Determine User Type
 
 [Statistics](https://github.com/saramqth/Booking/wiki/View-Statistics)
 
-[View Halls Assessment]()
+[View Halls Assessment](https://github.com/saramqth/Booking/wiki/view-halls-assessment)
 
 [View Bookings](https://github.com/saramqth/Booking/wiki/View-Bookings)
 
