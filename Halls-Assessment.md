@@ -6,7 +6,9 @@ If you want to **Halls Assessment**, you can do it simply.
 2. you can see it.
 
 # Example 
-![attachFile_1694426803_aZT9hXjQmr Image 17](https://github.com/saramqth/Booking/assets/143884744/02164b41-d621-4beb-b589-ab37572bab17)
+<img src="https://github.com/saramqth/Booking/assets/143884744/02164b41-d621-4beb-b589-ab37572bab17" width="400">
+
+you can see:
 
 
 
