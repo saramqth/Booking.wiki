@@ -36,5 +36,6 @@ The information outlines the steps users need to follow to initiate the process 
 ### Example
 ***
 
+<img src="https://github.com/saramqth/Booking/blob/main/IMG_1513.jpg" width="400">
 
 [Next](https://github.com/saramqth/Booking/wiki/Cancel-Booking)->
