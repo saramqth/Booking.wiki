@@ -1,7 +1,7 @@
 ###  Summary 
 ***
 
-On this page you will find the **Administration** that had shown in 2 step by clicking on **"About The Administration"**
+On this page you will find the **** that had shown in 2 step by clicking on **"About The Administration"**
 
 ###  Steps 
 ***
