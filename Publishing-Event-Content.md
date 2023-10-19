@@ -3,7 +3,7 @@
 On this page, you can **Publish Content**
 
 
-## Steps
+###  Steps
 ***
 
 **1.** Click on "**Publish Content**" on the user's home page
@@ -17,7 +17,7 @@ On this page, you can **Publish Content**
 **5.** Click on the "**Publish Content**" button
 
 
-## Example
+###  Example
 ***
 
 
