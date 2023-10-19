@@ -15,7 +15,7 @@ _Sing Up page_
 6. Choose whether you are a **Student** or an **Employee**.
 7. Write the **Username** you want for this account.
 8. Set a **Password**.
-9. Click on the "**انشاء**" button.
+9. Click on the **Create**"**انشاء**" button.
 
 
 ## Example
