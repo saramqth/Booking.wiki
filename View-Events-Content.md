@@ -1,1 +1,1 @@
-[Next](https://github.com/saramqth/Booking/wiki/Determine-User-Tybe)->
+[Next](https://github.com/saramqth/Booking/wiki/Determine-User-Type)->
