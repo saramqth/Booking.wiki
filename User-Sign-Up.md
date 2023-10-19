@@ -1,6 +1,6 @@
 ## Summary
 
-When someone wants to **Sing in** to a platform or service for the first time, they are required to create an account "**Sing up**". Once the registration process is complete, the user can **Sing in** or **Login** using the established credentials.
+On this page, the user will creates a new account.
 
 ## Steps
 <img src="https://github.com/saramqth/Booking/assets/143931293/6adc2634-a7fc-4c5c-8a05-6965d4729c39" width="400">
