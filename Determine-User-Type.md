@@ -1,7 +1,7 @@
 ### Summary
 ***
 
-In this page **stackholders** will **choose thier role** to have access to the services they need.
+On this page **stakeholders** will **choose their role** to have access to the services they need.
 
 ### Steps
 ***
