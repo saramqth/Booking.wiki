@@ -1,9 +1,9 @@
-## Summary
+### Summary
 ***
 
 On this page, the user will creates a new account.
 
-## Steps
+### Steps
 ***
 
 <img src="https://github.com/saramqth/Booking/assets/143931293/6adc2634-a7fc-4c5c-8a05-6965d4729c39" width="400">
@@ -29,7 +29,7 @@ _Sing Up page_
 **9.** Click on the "**Create**" button.
 
 
-## Example
+### Example
 ***
 
 <img src="https://github.com/saramqth/Booking/assets/143931293/39c74515-1ce1-4007-ba11-d530c26de552" width="400">
