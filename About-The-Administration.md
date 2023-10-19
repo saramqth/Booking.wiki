@@ -1,21 +1,21 @@
 ###  Summary 
 ***
 
-On this page you will find the that had shown in 2 step by clicking on **"About The Administration"**
+This page will teach the stakeholder how to **find** and **view** a **summary** of the **university administration**
 
 ###  Steps 
 ***
 
-**1.** Click on **"About The Administration"** in the header
+**1.** Click on the **"About The Administration"** header in the navigation path
 
-**2.** you will see it
+**2.** You will see a summary of the administration
  
 ###  Example
 ***
 
 <img src="https://github.com/saramqth/Booking/assets/143884744/a12c1352-4ca8-4353-9644-55c74471da37" width="400">
 
-*This image will show you how to view the __Administration__ by clicking on __"About The Administration"__*
+ _This interface shows a summary of the university administration_
 
 
 <-[Back](https://github.com/saramqth/Booking/wiki/View-Events-Content) | [Table of Content](https://github.com/saramqth/Booking/wiki/Table-of-Content) | [Next](https://github.com/saramqth/Booking/wiki/Halls-Assessment)->
