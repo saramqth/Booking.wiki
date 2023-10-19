@@ -1,7 +1,7 @@
 
 ***
 
-**1. User**
+### 1. User
 
 ***
 
@@ -29,11 +29,11 @@
 
 ***
 
-**2. Volunteer**
+### 2. Volunteer
 
 ***
 
-2.1 Determine User Type
+2.1 [Determine User Type](https://github.com/saramqth/Booking/wiki/Determine-User-Type)
 
 2.2 [Log In](https://github.com/saramqth/Booking/wiki/Log-In)
 
@@ -49,7 +49,7 @@
 
 ***
 
-**3. Staff**
+### 3. Staff
 
 ***
 
@@ -67,7 +67,7 @@
 
 ***
 
-**4. Manager**
+### 4. Manager
 
 ***
 
