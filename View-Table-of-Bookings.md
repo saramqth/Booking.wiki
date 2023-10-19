@@ -1,7 +1,7 @@
 ###  Summary
 ***
 
-if you want to **view the Table of Booking**, you can simply find it.
+On this page you can view using **"View the Table of Booking"**.
 
 ###  Steps 
 ***
