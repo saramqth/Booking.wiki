@@ -3,7 +3,7 @@ You can easily request to volunteering.
 
 
 ## Steps
-1. Click on "**تقديم تطوع**".
+1. Click on Request Volunteering"**تقديم تطوع**".
 <img src="https://github.com/saramqth/Booking/assets/143931293/33ea0877-2950-459e-9f30-44527cb4ee83" width="400">
 
 _Volunteer Home Page_
@@ -15,15 +15,15 @@ _Request Volunteering Page_
 2. Choose the activity you want.
 3. Choose the communication way, either **Email** or **Mobile Phone**.
 4. Enter your email or mobile number based on the option you selected in step3.
-5. Click the "**ارسال**" button.
+5. Click the **Submit**"**ارسال**" button.
 
 
 ## Example
 1. Go to the Volunteer request page.
-2. Choose "لغة الإشارة".
-3. Click "الإيميل".
+2. Choose "Sign language".
+3. Click Email"الإيميل".
 4. Write your email "s444006581@st.uqu.edu.sa".
-5. Click the "ارسال" button.
+5. Click the **Submit**"ارسال" button.
 
 
 
