@@ -1,34 +1,38 @@
 ### Summary
 ***
-On this page, you can **Publish Content**
+On this page, you can **Publish Content**.
 
 
 ## Steps
 ***
 
-**1.** Click on "**Publish Content**".
-<img src="https://github.com/saramqth/Booking/assets/143931293/32bea4d9-5e97-4ab6-9a15-d41e6918a7ee" width="400">
+**1.** Click on "**Publish Content**" on the user's home page.
 
-_Uesr Home Page_
+**2.** **Select** the **File** you want.
 
+**3.** Press the **Upload a File** button.
+
+**4.** Wait for it to load until it reaches **100%**.
+
+**5.** Click on the "**Publish Content**" button.
+
+
+## Example
+***
 
 
 <img src="https://github.com/saramqth/Booking/assets/143931293/6cfbef32-ae44-42db-af96-d7afb5a788af" width="400">
 
 _Event Content  Publishing Page_
 
-**2.** **Select** the **File** you want.
-**3.** Press the **Upload a File** button.
-**4.** Wait for it to load until it reaches **100%**.
-**5.** Click on the "**Publish Content**" button.
-
-
-## Example
-
 **1.** Click on Publish Content on the user's home page.
+
 **2.** Select the File "Sign_Language.pdf".
+
 **3.** Press the upload a file button.
+
 **4.** Wait until it becomes **100%**.
+
 **5.** Click on the Publish Content button.
 
 
