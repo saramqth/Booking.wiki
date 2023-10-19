@@ -59,5 +59,5 @@ Request to repair the projector screen located in the hall
 4. Submit
 
 
-<<[Back](https://github.com/saramqth/Booking/wiki/Cancel-Booking) | [Table of Content](https://github.com/saramqth/Booking/wiki/Table-of-Content) 
-| [Next](https://github.com/saramqth/Booking/wiki/Publishing-Event-Content)>>
+<-[Back](https://github.com/saramqth/Booking/wiki/Cancel-Booking) | [Table of Content](https://github.com/saramqth/Booking/wiki/Table-of-Content) 
+| [Next](https://github.com/saramqth/Booking/wiki/Publishing-Event-Content)->
