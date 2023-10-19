@@ -17,7 +17,9 @@ _It's 2 steps to view the **Statistics**._
 
 <img src="https://github.com/saramqth/Booking/assets/143884744/6067ee99-3851-4986-8972-ee12003fe364.jpeg" width="400">
 
-*This what you will see when you click on **Statistics** header in navigatoin*
+
+
+*This is what you will see when you click on **Statistics** header in navigatoin*
 
 * *Number of the reservations 156*
 * *Percentage in courses 35%*
@@ -25,5 +27,13 @@ _It's 2 steps to view the **Statistics**._
 * *Percentage for other 20%*
 
 
+
+***
+ 
+We are Always Here To Help
+
+[Click here to reach out to us](mailto:bookinghalls.help@gmail.com)
+
+***
 
 <-[Back](https://github.com/saramqth/Booking/wiki/Cancel-Bookings) | [Table of Content](https://github.com/saramqth/Booking/wiki/Table-of-Content) | [Next](https://github.com/saramqth/Booking/wiki/view-halls-assessment)->
