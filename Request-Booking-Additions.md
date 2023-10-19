@@ -8,11 +8,11 @@ If you want to **request additional orders** for your booking or event, you can 
 ### Steps
 ***
 
-**1.** Click on the **"Request Booking Adittions"** header in the navigation path
+**1.** Click on the **"Request Booking Additions"** header in the navigation path
 
 <img src="https://github.com/saramqth/Booking/blob/main/original-C10D0AD1-C0C1-4128-9742-86F6BC09A8E9.jpeg" width="400">
 
- _This interface show the user home page_
+ _This interface shows the user home page_
 
 
 **2.** Choose one of the **forms** to fill out
@@ -52,12 +52,19 @@ _this flow chart explain the process of requesting an additional orders using fo
 
 
 Request to repair the projector screen located in the hall
-1. Click on the **Request Booking Adittions** header in the navigation path
-2. Click on the **Adittions Form**
+1. Click on the **Request Booking Additions** header in the navigation path
+2. Click on the **Additions Form**
 > Since the request is not specific!
 3. Write your request in detail
 4. Submit
 
+***
+ 
+We are Always Here To Help
+
+[Click here to reach out to us](mailto:bookinghalls.help@gmail.com)
+
+***
 
 <-[Back](https://github.com/saramqth/Booking/wiki/Cancel-Booking) | [Table of Content](https://github.com/saramqth/Booking/wiki/Table-of-Content) 
 | [Next](https://github.com/saramqth/Booking/wiki/Publishing-Event-Content)->
