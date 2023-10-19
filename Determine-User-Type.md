@@ -32,4 +32,4 @@ style="width:400%;">
 _This video explains how to determine the user type_
 ***
 
-[Next](https://github.com/saramqth/Booking/wiki/Log-In)>>
+[Back]() | [Table of Content](https://github.com/saramqth/Booking/wiki/Table-of-Content) | [Next](https://github.com/saramqth/Booking/wiki/Log-In)>>
