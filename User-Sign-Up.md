@@ -37,4 +37,4 @@ _This interface shows the sing up page_
 _This is an example for creating a new account_
 
 
-<<[Back](https://github.com/saramqth/Booking/wiki/Log-In)
+<-[Back](https://github.com/saramqth/Booking/wiki/Log-In)
