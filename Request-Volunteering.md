@@ -1,5 +1,5 @@
 ## Summary
-You can easily request to volunteering. 
+You can easily request to volunteer. 
 
 
 ## Steps
@@ -14,7 +14,7 @@ _Request Volunteering Page_
 
 2. Choose the activity you want.
 3. Choose the communication way, either **Email** or **Mobile Phone**.
-4. Enter your email or mobile number based on the option you selected in step3.
+4. Enter your email or mobile number based on the option you selected in step 3.
 5. Click the **Submit**"**ارسال**" button.
 
 
@@ -25,7 +25,13 @@ _Request Volunteering Page_
 4. Write your email "s444006581@st.uqu.edu.sa".
 5. Click the **Submit**"ارسال" button.
 
+***
 
+We are Always Here To Help
+
+[Click here to reach out to us](mailto:bookinghalls.help@gmail.com)
+
+***
 
 <<[Back](https://github.com/saramqth/Booking/wiki/Halls-Assessment) | [Table of Content](https://github.com/saramqth/Booking/wiki/Table-of-Content) 
 | [Next](https://github.com/saramqth/Booking/wiki/Confirming-Bookings)>>
