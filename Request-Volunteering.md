@@ -1,29 +1,51 @@
-## Summary
-You can easily request to volunteer. 
+### Summary
+***
+
+This page teach the Volunteers how to **Volunteer** for an **event** 
 
 
-## Steps
-1. Click on Request Volunteering"**تقديم تطوع**".
+### Steps
+***
+
+**1.** Click on the **"Request Volunteering"** header in the navigation path
+
 <img src="https://github.com/saramqth/Booking/assets/143931293/33ea0877-2950-459e-9f30-44527cb4ee83" width="400">
 
-_Volunteer Home Page_
+_This interface shows the volunteer home page_
 
 <img src="https://github.com/saramqth/Booking/assets/143931293/8f6a7c5f-81a2-4ad5-8eb0-495e79456d7e" width="400">
 
-_Request Volunteering Page_
+_This interface shows the request volunteering page_
 
-2. Choose the activity you want.
-3. Choose the communication way, either **Email** or **Mobile Phone**.
-4. Enter your email or mobile number based on the option you selected in step 3.
-5. Click the **Submit**"**ارسال**" button.
+**2.** Choose the **event** you want to **volunteer** in
+
+**3.** Choose the **communication way**
+
+---> Email
+
+---> Phone Number
+
+**4.** 
+
+---> If you choose "**Email**" then enter your email address
+
+---> If you choose "**Phone Number**" then enter your phone number
+
+**5.** Submit
 
 
-## Example
-1. Go to the Volunteer request page.
-2. Choose "Sign language".
-3. Click Email"الإيميل".
-4. Write your email "s444006581@st.uqu.edu.sa".
-5. Click the **Submit**"ارسال" button.
+### Example
+***
+
+**1.** Click on the **"Request Volunteering"** header
+
+**2.** Choose the event: "Sign language"
+
+**3.** Choose "Email"
+
+**4.** Write your email address: "s444006581@st.uqu.edu.sa"
+
+**5.** Submit
 
 ***
 
