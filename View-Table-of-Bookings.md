@@ -17,7 +17,7 @@ if you want to **view the Table of Booking**, you can simply find it.
 
 **1.** _click on **"View by Table"**_
 
- you can see:
+**2.** you can see:
 * the name of the hall.
 * the name of the event.
 * the date from Saturday to Thursday.
