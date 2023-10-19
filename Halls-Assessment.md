@@ -19,14 +19,20 @@ you can choose:
 * the name of the hall.
 * how clean is it 
 1. good 
-2. mediam
+2. medium
 3. bad
 * how good Air Conditioning
 1. good 
-2. mediam
+2. medium
 3. bad
 * note
 
+ 
+***
+
+We are Always Here To Help
+
+[Click here to reach out to us](mailto:bookinghalls.help@gmail.com)
 
 ***
 
