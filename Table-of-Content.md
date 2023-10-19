@@ -27,51 +27,64 @@
 
 
 
+***
+
 **2. Volunteer**
 
-Determine User Type
+***
 
-[Log In](https://github.com/saramqth/Booking/wiki/Log-In)
+2.1 Determine User Type
 
-[View Events Content](https://github.com/saramqth/Booking/wiki/View-Events-Content)
+2.2 [Log In](https://github.com/saramqth/Booking/wiki/Log-In)
 
-[About The Administration](https://github.com/saramqth/Booking/wiki/About-The-Administration)
+2.3 [View Events Content](https://github.com/saramqth/Booking/wiki/View-Events-Content)
 
-[Halls Assessment](https://github.com/saramqth/Booking/wiki/Halls-Assessment)
+2.4 [About The Administration](https://github.com/saramqth/Booking/wiki/About-The-Administration)
 
-[Request Volunteering](https://github.com/saramqth/Booking/wiki/Request-Volunteering)
+2.5 [Halls Assessment](https://github.com/saramqth/Booking/wiki/Halls-Assessment)
+
+2.6 [Request Volunteering](https://github.com/saramqth/Booking/wiki/Request-Volunteering)
 
 
+
+***
 
 **3. Staff**
 
-Determine User Type
+***
 
-[View Events Content](https://github.com/saramqth/Booking/wiki/View-Events-Content)
+3.1 Determine User Type
 
-[About The Administration](https://github.com/saramqth/Booking/wiki/About-The-Administration)
+3.2 [View Events Content](https://github.com/saramqth/Booking/wiki/View-Events-Content)
 
-[View Bookings](https://github.com/saramqth/Booking/wiki/View-Bookings)
+3.3 [About The Administration](https://github.com/saramqth/Booking/wiki/About-The-Administration)
 
-Confirming Bookings
+3.4 [View Bookings](https://github.com/saramqth/Booking/wiki/View-Bookings)
+
+3.5 Confirming Bookings
 
 
+
+***
 
 **4. Manager**
 
-Determine User Type
+***
 
-[View Events Content](https://github.com/saramqth/Booking/wiki/View-Events-Content)
 
-[About The Administration](https://github.com/saramqth/Booking/wiki/About-The-Administration)
+4.1 Determine User Type
 
-Cancel Bookings
+4.2 [View Events Content](https://github.com/saramqth/Booking/wiki/View-Events-Content)
 
-[Statistics](https://github.com/saramqth/Booking/wiki/View-Statistics)
+4.3 [About The Administration](https://github.com/saramqth/Booking/wiki/About-The-Administration)
 
-[View Halls Assessment](https://github.com/saramqth/Booking/wiki/view-halls-assessment)
+4.4 Cancel Bookings
 
-[View Bookings](https://github.com/saramqth/Booking/wiki/View-Bookings)
+4.5 [Statistics](https://github.com/saramqth/Booking/wiki/View-Statistics)
+
+4.6 [View Halls Assessment](https://github.com/saramqth/Booking/wiki/view-halls-assessment)
+
+4.7 [View Bookings](https://github.com/saramqth/Booking/wiki/View-Bookings)
 
 
 
