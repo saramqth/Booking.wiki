@@ -19,10 +19,10 @@ _It's 2 steps to view the **Statistics**._
 
 *This what you will see.*
 
-* *Number of the reservations*
-* *Percentage in courses*
-* *Percentage in discussions*
-* *Percentage for other*
+* *Number of the reservations 156*
+* *Percentage in courses 35%*
+* *Percentage in discussions 45%*
+* *Percentage for other 20%*
 
 
 
