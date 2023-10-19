@@ -24,8 +24,14 @@ _This video explains how to cancel a booking_
 
 
 
+***
 
+ 
+We are Always Here To Help
 
+[Click here to reach out to us](mailto:bookinghalls.help@gmail.com)
+
+***
 
 
 
