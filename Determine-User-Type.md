@@ -1,22 +1,22 @@
 ### Summary
 ***
 
-The task information on this page will help users understand how to identify themselves to enable them to have access to the services they need
+In this page **stackholders** will **choose thier role** to have access to the services they need.
 
 ### Steps
 ***
 
-**1.** Go to the user type
+**1.** Go to the **"User Type"** page from the navigation path
 
 **2.** Determine the user type:
 
----> If you are from the staff click on (employee)
+---> If you are from the staff click on (**Staff**)
 
----> If you are the manager click on (Manager)
+---> If you are the manager click on (**Manager**)
 
----> If you are a user click on (User)
+---> If you are a user click on (**User**)
 
----> If you are a volunteer click on (volunteer)
+---> If you are a volunteer click on (**Volunteer**)
 
 
 ### Example
@@ -29,7 +29,7 @@ The task information on this page will help users understand how to identify the
 style="width:400%;">
 
 </a> </div>
-This video explains how to determine the user type
+_This video explains how to determine the user type_
 ***
 
 [Next](https://github.com/saramqth/Booking/wiki/Log-In)>>
