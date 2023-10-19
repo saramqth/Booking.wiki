@@ -17,7 +17,7 @@ _It's 2 steps to view the **Statistics**._
 
 <img src="https://github.com/saramqth/Booking/assets/143884744/6067ee99-3851-4986-8972-ee12003fe364.jpeg" width="400">
 
-*This what you will see.*
+*This what you will see when you click on **Statistics** header in navigatoin*
 
 * *Number of the reservations 156*
 * *Percentage in courses 35%*
