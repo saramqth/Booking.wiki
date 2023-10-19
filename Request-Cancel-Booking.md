@@ -1,8 +1,7 @@
 ### Summary
 ***
 
-If you want to **cancel** your booking, you can request to **delete** it
-
+This page will teach the user how to **cancel a booking **
 
 
 ### Steps
@@ -10,7 +9,7 @@ If you want to **cancel** your booking, you can request to **delete** it
 
 <img src="https://github.com/saramqth/Booking/assets/143884744/e65e1400-f586-4281-8dfd-4313dffa91af.jpeg" width="400">
 
-*This SmartArt shows how to **cancel** your booking easily*
+*This smartart shows how to **cancel** your booking easily*
 
 
 
