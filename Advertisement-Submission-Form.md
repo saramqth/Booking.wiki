@@ -1,7 +1,10 @@
 ### Summary
+***
+
 You can use this form to **publish an Advertisement** for your event
 
 ### Steps
+***
 
 **1.** Click on the **Advertisement Submission Form**
 
@@ -18,10 +21,13 @@ _This interface shows the Advertisement Submission Form_
 
 **3.** Choose the event **date**
 
-**4.** Submit
+**4.** Upload the advertisement
+
+**5.** Submit
 
 
 ### Example
+***
 
 **1.** Click on the Advertisement Submission Form
 
@@ -29,6 +35,8 @@ _This interface shows the Advertisement Submission Form_
 
 **3.** Choose the event date: 17/10/2023
 
-**4.** Submit
+**4.** Upload the advertisement
 
-<<[Back](https://github.com/saramqth/Booking/wiki/Request-Booking-Adittions)
+**5.** Submit
+
+<-[Back](https://github.com/saramqth/Booking/wiki/Request-Booking-Adittions)
