@@ -1,32 +1,32 @@
 ### Summary
 ***
 
-On this page, the user will creates a new account.
+In this page the user will **create a new account**
 
 ### Steps
 ***
 
 <img src="https://github.com/saramqth/Booking/assets/143931293/6adc2634-a7fc-4c5c-8a05-6965d4729c39" width="400">
 
-_Sing Up page_
+_This interface shows the sing up page_
 
-**1.** Write your **Name**.
+**1.** Write your **Name**
 
-**2.** Write your **University Email** address.
+**2.** Write your **University Email** address
 
-**3.** Write the **Department**/ **Institution**  you are studying in or graduated from.
+**3.** Write the **Department**/ **Institution**  you are studying in or graduated from
 
-**4.**
+**4.** Choose your **role** 
 
-**5.** Write your **Phone Number**.
+**5.** Write your **Phone Number**
 
-**6.** Choose whether you are a **Student** or an **Employee**.
+**6.** Choose whether you are a **Student** or an **Employee**
 
-**7.** Write the **Username** you want for this account.
+**7.** Write the **Username** you want for this account
 
-**8.** Set a **Password**.
+**8.** Set a **Password**
 
-**9.** Click on the "**Create**" button.
+**9.** Click on the "**Create**" button
 
 
 ### Example
@@ -34,7 +34,7 @@ _Sing Up page_
 
 <img src="https://github.com/saramqth/Booking/assets/143931293/39c74515-1ce1-4007-ba11-d530c26de552" width="400">
 
-_create a new account_
+_This is an example for creating a new account_
 
 
 <<[Back](https://github.com/saramqth/Booking/wiki/Log-In)
