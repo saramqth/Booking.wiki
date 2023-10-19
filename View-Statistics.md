@@ -1,7 +1,6 @@
 ###  Summary
 ***
-
-This will show you the **Statistics** of the reservations.
+ This page will allow the to view the **Statistics** of the booking.
 
 ###  Steps 
 ***
