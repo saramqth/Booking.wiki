@@ -43,4 +43,4 @@ On this page the user will **fill in** the **required informations** to **book a
 
 <img src="https://github.com/saramqth/Booking/blob/main/IMG_1513.jpg" width="400">
 
-<-[Back]() | [Table of Content]() | [Next](https://github.com/saramqth/Booking/wiki/Cancel-Booking)->
+<-[Back]() | [Table of Content](https://github.com/saramqth/Booking/wiki/Booking) | [Next](https://github.com/saramqth/Booking/wiki/Cancel-Booking)->
