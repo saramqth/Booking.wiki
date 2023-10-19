@@ -1,9 +1,11 @@
 ###  Summary 
-
+On this page you will find the **"About The Administration"**.
 
 ###  Steps 
+**1.** Click on **"About The Administration"** in the header
 
-
+**2.** you will see it
+ 
 ###  Example
 
 
