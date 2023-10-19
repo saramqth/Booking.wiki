@@ -53,7 +53,7 @@
 
 ***
 
-3.1 Determine User Type
+3.1 [Determine User Type](https://github.com/saramqth/Booking/wiki/Determine-User-Type)
 
 3.2 [View Events Content](https://github.com/saramqth/Booking/wiki/View-Events-Content)
 
@@ -72,7 +72,7 @@
 ***
 
 
-4.1 Determine User Type
+4.1 [Determine User Type](https://github.com/saramqth/Booking/wiki/Determine-User-Type)
 
 4.2 [View Events Content](https://github.com/saramqth/Booking/wiki/View-Events-Content)
 
