@@ -43,5 +43,5 @@ _This interface shows the view bookings page_
 
 
 
-<<[Back](https://github.com/saramqth/Booking/wiki/Log-In) | [Table of Content](https://github.com/saramqth/Booking/wiki/Table-of-Content) 
-| [Next](https://github.com/saramqth/Booking/wiki/Request-Booking)>>
+<-[Back](https://github.com/saramqth/Booking/wiki/Log-In) | [Table of Content](https://github.com/saramqth/Booking/wiki/Table-of-Content) 
+| [Next](https://github.com/saramqth/Booking/wiki/Request-Booking)->
