@@ -4,23 +4,11 @@ At Umm Al-Qura University, there are many events that you can be accessed either
 
 
 ## Steps
-**1.** Click on "**الاطلاع على الحجوزات**".
+**1.** Click on **View Bookings**"**الاطلاع على الحجوزات**".
 
 <img src="https://github.com/saramqth/Booking/assets/143931293/6d525eaa-53d7-4619-974a-087313302890" width="400">
 
 _User Home Page_
-
-
-
-<img src="https://github.com/saramqth/Booking/assets/143931293/b99e9cc2-2689-45f0-8010-4ef8b7b61aaf" width="400">
-
-_Staff Home Page_
-
-
-
-<img src="https://github.com/saramqth/Booking/assets/143931293/162f4d63-eb89-48d9-88bb-ff12bd8d8e83" width="400">
-
-_Manager Home Page_
 
 
 
