@@ -1,6 +1,6 @@
 ### Summary
 ***
-In this page, you can **Publish Content**
+On this page, you can **Publish Content**
 
 
 ## Steps
