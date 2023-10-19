@@ -1,16 +1,14 @@
 ### Summary
 ***
 
-This page will guide staff through the steps to rejecting user requests for reservations
+This page will guide manager through the steps to cancel the user booking 
 
 ### Steps
 ***
 
-1-Click the button "confirming a reservation"
+**1.** Click on **"Cancel Bookings"** header in the navigation path
 
-2-Select the option "Body language course"
-
-3-click on the "cancel symbol"
+**2.** Click on the "Cancel Icon" next to the event you want to cancel its booking
 
 
 ### Example
