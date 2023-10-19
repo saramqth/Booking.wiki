@@ -1,14 +1,18 @@
-## Summary
-If you want to **request additional orders** for your reservation or event, you can choose one of the **forms** to fill out.
+### Summary
+***
+
+If you want to **request additional orders** for your booking or event, you can choose one of the **forms** to fill out
 
 
 
-## Steps
+### Steps
+***
+
 **1.** Click on the **"Request Booking Adittions"** header in the navigation path
 
 <img src="https://github.com/saramqth/Booking/blob/main/original-C10D0AD1-C0C1-4128-9742-86F6BC09A8E9.jpeg" width="400">
 
- _This interface show the user prototype._
+ _This interface show the user home page_
 
 
 **2.** Choose one of the **forms** to fill out
@@ -21,8 +25,10 @@ If you want to **request additional orders** for your reservation or event, you 
 
 
 **3.**
-* If your event is a **discussion** you must fill out the **pledge** in the `->` **[Discussion Form](https://github.com/saramqth/Booking/wiki/Discussion-Form)** `<-`  and then you can use any of the requsting forms you need if you want to.
-* If your event is **not a discussion** you can **skip** the discussion form and **choose any form** you want:
+
+---> If your event is a **discussion** you must fill out the **pledge** in the `->` **[Discussion Form](https://github.com/saramqth/Booking/wiki/Discussion-Form)** `<-`  and then you can use any of the requsting forms you need if you want to
+
+---> If your event is **not a discussion** you can **skip** the discussion form and **choose any form** you want:
 
 |[Hospitality Form](https://github.com/saramqth/Booking/wiki/Hospitality-Form)|
 |-|
@@ -41,7 +47,9 @@ _this flow chart explain the process of requesting an additional orders using fo
 
 
 
-## Example
+### Example
+***
+
 
 Request to repair the projector screen located in the hall
 1. Click on the **Request Booking Adittions** header in the navigation path
