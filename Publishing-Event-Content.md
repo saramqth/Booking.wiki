@@ -1,16 +1,16 @@
 ### Summary
 ***
-On this page, you can **Publish Content**
+This page will teach the user how **publish the content** of their event
 
 
 ###  Steps
 ***
 
-**1.** Click on "**Publish Content**" on the user's home page
+**1.** Click on the "**Publish Content**" header in the navigation path
 
 **2.** **Select** the **File** you want
 
-**3.** Press the **Upload a File** button
+**3.** Press the **"Upload File"** button
 
 **4.** Wait for it to load until it reaches **100%**
 
@@ -20,24 +20,24 @@ On this page, you can **Publish Content**
 ###  Example
 ***
 
+**1.** Click on "Publish Content" header
 
 <img src="https://github.com/saramqth/Booking/assets/143931293/c2edbeba-a3ab-4c16-89bd-be853dc066b4" width="400">
 
 _This interface shows the user home page_
 
-**1.** Click on Publish Content
 
 <img src="https://github.com/saramqth/Booking/assets/143931293/6cfbef32-ae44-42db-af96-d7afb5a788af" width="400">
 
-_This interface shows the Event Content Publishing Page_
+_This interface shows the publishing event content page_
 
-**2.** Select the File "Sign_Language.pdf"
+**2.** Select the File: "Sign_Language.pdf"
 
-**3.** Press the upload a file button
+**3.** Press the "upload file" button
 
 **4.** Wait until it becomes **100%**
 
-**5.** Click on the Publish Content button
+**5.** Click on the "Publish Content" button
 
 ***
 
