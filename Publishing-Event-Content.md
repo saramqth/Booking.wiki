@@ -1,7 +1,6 @@
 ### Summary
 ***
-
-One of the things you can do as a user is to **Publish Event Content**
+In this page, you can **Publish Content**
 
 
 ## Steps
