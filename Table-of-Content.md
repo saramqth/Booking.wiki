@@ -19,7 +19,7 @@
 
 1.7 [Request Booking](https://github.com/saramqth/Booking/wiki/Request-Booking)
 
-1.8 [Cancel Booking Request](https://github.com/saramqth/Booking/wiki/Cancel-Booking)
+1.8 [Request Cancel Booking](https://github.com/saramqth/Booking/wiki/Cancel-Booking)
 
 1.9 [Request Booking Adittions](https://github.com/saramqth/Booking/wiki/Request-Booking-Adittions)
 
@@ -78,11 +78,11 @@
 
 4.3 [About The Administration](https://github.com/saramqth/Booking/wiki/About-The-Administration)
 
-4.4 Cancel Bookings
+4.4 [Cancel Bookings]()
 
 4.5 [Statistics](https://github.com/saramqth/Booking/wiki/View-Statistics)
 
-4.6 [View Halls Assessment](https://github.com/saramqth/Booking/wiki/view-halls-assessment)
+4.6 [Assessments](https://github.com/saramqth/Booking/wiki/view-halls-assessment)
 
 4.7 [View Bookings](https://github.com/saramqth/Booking/wiki/View-Bookings)
 
