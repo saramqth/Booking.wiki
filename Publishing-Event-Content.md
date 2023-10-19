@@ -21,12 +21,15 @@ On this page, you can **Publish Content**.
 ***
 
 
+<img src="https://github.com/saramqth/Booking/assets/143931293/c2edbeba-a3ab-4c16-89bd-be853dc066b4" width="400">
+
+__
+
+**1.** Click on Publish Content.
+
 <img src="https://github.com/saramqth/Booking/assets/143931293/6cfbef32-ae44-42db-af96-d7afb5a788af" width="400">
 
 _Event Content  Publishing Page_
-
-**1.** Click on Publish Content on the user's home page.
-
 **2.** Select the File "Sign_Language.pdf".
 
 **3.** Press the upload a file button.
