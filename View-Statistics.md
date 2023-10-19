@@ -27,4 +27,4 @@ _It's 1 step to view the **Statistics**._
 
 ***
 
-<-[Back]() | [Table of Content](https://github.com/saramqth/Booking/wiki/Table-of-Content) | [Next]()->
+<-[Back](https://github.com/saramqth/Booking/wiki/Cancel-Bookings) | [Table of Content](https://github.com/saramqth/Booking/wiki/Table-of-Content) | [Next]()->
