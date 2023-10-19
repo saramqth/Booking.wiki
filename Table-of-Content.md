@@ -17,7 +17,7 @@
 
 1.6 [View Bookings](https://github.com/saramqth/Booking/wiki/View-Bookings)
 
-1.7 Request Booking
+1.7 [Request Booking](https://github.com/saramqth/Booking/wiki/Request-Booking)
 
 1.8 [Cancel Booking Request](https://github.com/saramqth/Booking/wiki/Cancel-Booking)
 
