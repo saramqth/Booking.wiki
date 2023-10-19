@@ -1,7 +1,7 @@
 ### Summary
 ***
 
-In this page the stakeholders (**Users** & **Volunteers**) will **login** to their account
+On this page the stakeholders (**Users** & **Volunteers**) will **login** to their account
 
 ### Steps
 ***
