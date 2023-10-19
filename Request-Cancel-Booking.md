@@ -34,6 +34,6 @@ If you want to **cancel** your booking, you can request to **delete** it
 ***
 
 
-<-[Back]() | [Table of Content](https://github.com/saramqth/Booking/wiki/Table-of-Content) 
+<-[Back](https://github.com/saramqth/Booking/wiki/Request-Booking) | [Table of Content](https://github.com/saramqth/Booking/wiki/Table-of-Content) 
  | [Next]()->
 
