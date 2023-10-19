@@ -1,7 +1,11 @@
 ### Summary
+***
+
 In this form, you will fill a **pledge** for your **discussion**
 
 ### Steps
+***
+
 **1.** Click on the **Discussion Form**
 
 <img src="https://github.com/saramqth/Booking/blob/main/original-B72B8DEF-6530-4BD8-9E3B-C5A70BD9053B.jpeg" width="400">
@@ -20,6 +24,8 @@ _this interface show the forms avaible to the user_
 
 
 ### Example
+***
+
 
 **1.** Click on the Discussion Form
 
