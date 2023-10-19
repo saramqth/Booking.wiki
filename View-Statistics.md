@@ -1,6 +1,6 @@
 ###  Summary
 ***
- This page will allow the to view the **Statistics** of the booking.
+ This page will allow the manager to view the **Statistics** of the booking.
 
 ###  Steps 
 ***
