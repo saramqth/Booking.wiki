@@ -10,11 +10,11 @@ This page will guide staff through the steps to successfully confirm user reques
 
 **2.** 
 
----> 
+---> If the user's booking request time **dose not conflict** with other bookings times, click on the **"Confirming Icon"** next to the event you want to confirm its booking
 
---->
+---> If the user's booking request time **dose conflict** with other bookings times, click on the **"cancellation Icon"** next to the event you want to reject its booking
 
-**3.** Click on the " "
+
 
 
 
@@ -29,4 +29,4 @@ This page will guide staff through the steps to successfully confirm user reques
 _This video explains how to confirm a reservation_
 
 
-[Next](https://github.com/saramqth/Booking/wiki/Bookings-Rejecting)>>
+<-[Back]() | [Table of Content]() | [Next](https://github.com/saramqth/Booking/wiki/Bookings-Rejecting)->
