@@ -43,6 +43,12 @@ On this page the user will **fill in** the **required information** to **book a 
 
 <img src="https://github.com/saramqth/Booking/blob/main/508802AA-6637-4A9E-B938-4A3D8F917F32.jpg" width="400">
 
+***
+ 
+We are Always Here To Help
 
+[Click here to reach out to us](mailto:bookinghalls.help@gmail.com)
+
+***
 
 <-[Back](https://github.com/saramqth/Booking/wiki/View-Bookings) | [Table of Content](https://github.com/saramqth/Booking/wiki/Booking) | [Next](https://github.com/saramqth/Booking/wiki/Request-Cancel-Booking)->
