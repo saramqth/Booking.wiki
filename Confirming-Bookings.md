@@ -1,16 +1,16 @@
 ### Summary
 ***
 
-This page will guide staff through the steps to successfully confirm user requests for reservations
+On this page will guide staff through the steps to successfully confirm user requests for reservations
 
 ### Steps
 ***
 
-1-Click the button "confirming a reservation"
+**1.** Click the button "**Confirm Bookings **"
 
-2-Select the option "Body language course"
+**2.** Select the option "**Body language course**"
 
-3-click on the "checkmark"
+**3.** Click on the " "
 
 
 
@@ -22,7 +22,7 @@ This page will guide staff through the steps to successfully confirm user reques
  <img src="https://img.youtube.com/vi/wlgvsRuR_zM/0.jpg" style="width:400%;">
 
 </a> </div>
-**This video explains how to confirm a reservation**
+_This video explains how to confirm a reservation_
 
 
 [Next](https://github.com/saramqth/Booking/wiki/Bookings-Rejecting)>>
