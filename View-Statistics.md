@@ -7,7 +7,7 @@
 
 <img src="https://github.com/saramqth/Booking/assets/143884744/23f8c897-629d-42f4-a0e7-69be299c4629.jpeg" width="400">
 
-_It's 1 step to view the **Statistics**._
+_It's 2 steps to view the **Statistics**._
 
 ###  Example 
 ***
