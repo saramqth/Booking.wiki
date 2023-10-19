@@ -27,6 +27,12 @@ This page will guide staff through the steps to successfully confirm user reques
 
 </a> </div>
 _This video explains how to confirm a reservation_
+ 
+***
 
+We are Always Here To Help
 
+[Click here to reach out to us](mailto:bookinghalls.help@gmail.com)
+
+***
 <-[Back]() | [Table of Content]() | [Next](https://github.com/saramqth/Booking/wiki/Bookings-Rejecting)->
