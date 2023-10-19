@@ -1,12 +1,18 @@
-# Summary
+###  Summary
+***
+
 This will show you the **Statistics** of the reservations.
 
-# Steps 
+###  Steps 
+***
+
 <img src="https://github.com/saramqth/Booking/assets/143884744/23f8c897-629d-42f4-a0e7-69be299c4629.jpeg" width="400">
 
 _It's 1 step to view the **Statistics**._
 
-# Example 
+###  Example 
+***
+
 <img src="https://github.com/saramqth/Booking/assets/143884744/45d5e30d-cf14-4d31-9314-da9af9898df5.jpeg" width="400">
 
 
@@ -19,5 +25,6 @@ _It's 1 step to view the **Statistics**._
 * *Percentage in discussions*
 * *Percentage for other*
 
+***
 
-[Next](https://github.com/saramqth/Booking/wiki/Refrence)>>
+<-[Back]() | [Table of Content](https://github.com/saramqth/Booking/wiki/Table-of-Content) | [Next]()->
