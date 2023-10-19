@@ -1,14 +1,18 @@
 ### Summary
 ***
 
-On this page will guide staff through the steps to successfully confirm user requests for reservations
+This page will guide staff through the steps to successfully confirm user requests for booking
 
 ### Steps
 ***
 
-**1.** Click the button "**Confirm Bookings**"
+**1.** Click on the "**Confirm Bookings**" header in the navigation path
 
-**2.** Select the option "**Body language course**"
+**2.** 
+
+---> 
+
+--->
 
 **3.** Click on the " "
 
