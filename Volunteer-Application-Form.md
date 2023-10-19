@@ -1,7 +1,11 @@
 ### Summary
+***
+
 You can use this form to **request volunteers** for your event 
 
 ### Steps
+***
+
 **1.** Click on the **Volunteer Application Form**
 
 <img src="https://github.com/saramqth/Booking/blob/main/original-457362B8-EE06-45C3-BC27-AEE327CC5416.jpeg" width="400">
@@ -25,6 +29,8 @@ _this interface show the Volunteer Application Form_
 **6.** Submit
 
 ### Example
+***
+
 **1.** Click on the Volunteer Application Form
 
 **2.** Write the event name "Essential IT for Non-IT Executives"
