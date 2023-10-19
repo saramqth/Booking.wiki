@@ -8,7 +8,7 @@ This page will guide manager through the steps to cancel the user booking
 
 **1.** Click on **"Cancel Bookings"** header in the navigation path
 
-**2.** Click on the "Cancel Icon" next to the event you want to cancel its booking
+**2.** Click on the **"Confirming Icon"** next to the event you want to cancel its booking
 
 
 ### Example
@@ -19,7 +19,7 @@ This page will guide manager through the steps to cancel the user booking
  <img src="https://img.youtube.com/vi/wDEI27eGuJo/0.jpg" style="width:400%;">
 
 </a> </div>
-**This video explains how to reject a reservation**
+_This video explains how to cancel a booking_
 
 
 
@@ -32,4 +32,4 @@ This page will guide manager through the steps to cancel the user booking
 
 
 
-[Next](https://github.com/saramqth/Booking/wiki/View-Statistics)>>
+<-[Back]() | [Table of Content]() | [Next](https://github.com/saramqth/Booking/wiki/View-Statistics)->
