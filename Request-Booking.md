@@ -1,29 +1,34 @@
 ### Summary
 ***
-The information outlines the steps users need to follow to initiate the process of reserving services providing a clear path to submit their booking requests.
+On this page the user will **fill in** the **required informations** to **book a hall**
+
 
 ### Steps
 ***
 
-**1.** Choose the hall you want to book you have 10 halls you can choose only one of these halls
+**1.** Choose the hall you want to book (**only one**)
 
-**2.** Write the reason you are booking the hall
+**2.** Write the **purpose** of the booking
 
-**3.** Write the date you want to reserve the hall
+**3.** Write the **date** and the **time** of your booking
 
-**4.** If you have any notes about the booking please write it here
+**4.** Write down your **notes** if you have any
 
-**5.** Write your phone number so we can contact with you
+**5.** Write your **phone number**
 
-**6.**
+**6.** Write the name of the **entity requesting the booking**
 
-**7.** Write your full name
+**7.** Write your **full name**
 
-**8.**
+**8.** **Upload** the letter
 
-**9.**
+**9.** **Choose** the **transportation**
 
-**10.** If transportation is external please specify the college's location:
+---> **internal** (without network)
+
+---> **external** (with network)
+
+**10.** If the transportation is **external** please specify the college's location:
 
 ---> Al-Abdiya headquarters
 
@@ -31,11 +36,11 @@ The information outlines the steps users need to follow to initiate the process 
 
 ---> Al-Zahir headquarters
 
-**11.** Click on the "send"
+**11.** Submit
 
 ### Example
 ***
 
 <img src="https://github.com/saramqth/Booking/blob/main/IMG_1513.jpg" width="400">
 
-[Next](https://github.com/saramqth/Booking/wiki/Cancel-Booking)->
+<-[Back]() | [Table of Content]() | [Next](https://github.com/saramqth/Booking/wiki/Cancel-Booking)->
