@@ -78,7 +78,7 @@
 
 4.3 [About The Administration](https://github.com/saramqth/Booking/wiki/About-The-Administration)
 
-4.4 [Cancel Bookings]()
+4.4 [Cancel Bookings](https://github.com/saramqth/Booking/wiki/Cancel-Bookings)
 
 4.5 [Statistics](https://github.com/saramqth/Booking/wiki/View-Statistics)
 
