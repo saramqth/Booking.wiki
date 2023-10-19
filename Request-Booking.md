@@ -1,6 +1,6 @@
 ### Summary
 ***
-On this page the user will **fill in** the **required informations** to **book a hall**
+On this page the user will **fill in** the **required information** to **book a hall**
 
 
 ### Steps
@@ -41,6 +41,8 @@ On this page the user will **fill in** the **required informations** to **book a
 ### Example
 ***
 
-<img src="https://github.com/saramqth/Booking/blob/main/IMG_1513.jpg" width="400">
+<img src="https://github.com/saramqth/Booking/blob/main/508802AA-6637-4A9E-B938-4A3D8F917F32.jpg" width="400">
+
+
 
 <-[Back](https://github.com/saramqth/Booking/wiki/View-Bookings) | [Table of Content](https://github.com/saramqth/Booking/wiki/Booking) | [Next](https://github.com/saramqth/Booking/wiki/Request-Cancel-Booking)->
