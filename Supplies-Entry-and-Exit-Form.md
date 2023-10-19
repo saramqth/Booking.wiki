@@ -1,7 +1,11 @@
 ### Summary
+***
+
 You can use this form to **write all the supplies** you will need to **enter** and **exit** from the event hall
 
 ### Steps
+***
+
 
 **1.** Click on the **Supplies Entry and Exit Form**
 
@@ -29,8 +33,10 @@ _this interface show the Supplies Entry and Exit Form_
 **7.** Submit
 
 ### Example
+***
 
-**1.** Click on the Supplies Entry and Exit Form
+
+**1.** Click on the "Supplies Entry and Exit Form"
 
 **2.** Write the event name "Essential IT for Non-IT Executives"
 
