@@ -1,7 +1,7 @@
 ### Summary
 ***
 
-In this page the user will **create a new account**
+This page will teach the user how to **create a new account**
 
 ### Steps
 ***
