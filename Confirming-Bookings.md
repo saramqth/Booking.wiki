@@ -6,7 +6,7 @@ On this page will guide staff through the steps to successfully confirm user req
 ### Steps
 ***
 
-**1.** Click the button "**Confirm Bookings **"
+**1.** Click the button "**Confirm Bookings**"
 
 **2.** Select the option "**Body language course**"
 
