@@ -5,7 +5,7 @@
 
 ***
 
-1.1 Determine User Type
+1.1 [Determine User Type]()
 
 1.2 [Log In](https://github.com/saramqth/Booking/wiki/Log-In)
 
