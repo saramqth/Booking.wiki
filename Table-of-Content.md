@@ -61,7 +61,7 @@
 
 3.4 [View Bookings](https://github.com/saramqth/Booking/wiki/View-Bookings)
 
-3.5 Confirming Bookings
+3.5 [Confirming Bookings](https://github.com/saramqth/Booking/wiki/Confirming-Bookings)
 
 
 
