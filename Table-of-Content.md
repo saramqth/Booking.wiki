@@ -88,4 +88,4 @@
 
 
 
-<-[Back](https://github.com/saramqth/Booking/wiki/Halls-Booking) | [Next](https://github.com/saramqth/Booking/wiki/About-The-Administration)->
+<-[Back](https://github.com/saramqth/Booking/wiki/Booking) | [Next](https://github.com/saramqth/Booking/wiki/About-The-Administration)->
