@@ -1,10 +1,12 @@
 ### Summary
 ***
-On this page the user will **fill in** the **required information** to **book a hall**
+This page will teach the user how to **book a hall**
 
 
 ### Steps
 ***
+
+---> You can checks whether the desired booking time is available or not by  
 
 **1.** Choose the hall you want to book (**only one**)
 
