@@ -59,4 +59,4 @@ We are Always Here To Help
 
 ***
 
-<-[Back]() | [Table of Content](https://github.com/saramqth/Booking/wiki/Table-of-Content) | [Next]()->
+<-[Back]() | [Table of Content](https://github.com/saramqth/Booking/wiki/Table-of-Content) | [Next](https://github.com/saramqth/Booking/wiki/View-Bookings)->
