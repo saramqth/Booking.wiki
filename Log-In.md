@@ -6,10 +6,6 @@ On this page the stakeholders (**Users** & **Volunteers**) will **login** to the
 ### Steps
 ***
 
-<img src="https://github.com/saramqth/Booking/assets/143931293/13689224-6ac7-4b3e-81a3-6fb35fd67e8d" width="400">
-
-_This interface shows the login page_
-
 **1.** write the **User Name** you previously set
  
 **2.** write the **Password** for this account
@@ -20,6 +16,10 @@ _This interface shows the login page_
 
 ### Example
 ***
+
+<img src="https://github.com/saramqth/Booking/assets/143931293/13689224-6ac7-4b3e-81a3-6fb35fd67e8d" width="400">
+
+_This interface shows the login page_
 
 **1.** write the User name **"Fidaa"**
 
