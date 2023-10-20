@@ -25,8 +25,7 @@ On this page **stakeholders** will **choose their role** to have access to the s
 
 <div align="left">
  <a href="https://www.youtube.com/watch?v=WjqP3ydJ06E">
- <img src="https://img.youtube.com/vi/WjqP3ydJ06E/0.jpg" 
-style="width:400%;">
+ <img src="https://img.youtube.com/vi/WjqP3ydJ06E/0.jpg"style="width:400%;">
 
 </a> </div>
 _This video explains how to determine the user type_
