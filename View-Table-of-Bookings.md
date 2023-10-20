@@ -1,7 +1,7 @@
 ###  Summary
 ***
 
-This page will teach the user how to view bookings by using  **Table of Bookings**
+This page explains to the stakeholders how to view bookings by using  **Table of Bookings**
 
 ###  Steps 
 ***
