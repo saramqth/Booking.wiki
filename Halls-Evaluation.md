@@ -27,7 +27,7 @@ This page explain to the user how to **evaluate the halls**
 
 ---> Bad
 
-**5.** Write down **notes** if you have any
+**5.** Write down your **notes** if you have any
 
 **6.** Submit
 
