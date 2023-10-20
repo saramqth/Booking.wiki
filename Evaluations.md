@@ -30,7 +30,7 @@ _This interface shows the evaluations page_
 
 ---> evaluation 3
 
-if you want more explanation about the evaluations `->` [click here](https://github.com/saramqth/Booking/wiki/Halls-Assessment) `<-`
+if you want more explanation about the evaluations `->` [click here](https://github.com/saramqth/Booking/wiki/Halls-Evaluation) `<-`
 
 ***
  
