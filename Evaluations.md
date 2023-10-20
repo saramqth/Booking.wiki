@@ -8,7 +8,9 @@ On this page, we will outline the steps the manager will follow to review users 
 ***
 
 **1.** Click on  the **Evaluations** header in the navigation path
+
 **2.** Select the hall you want to view its evaluations
+
 **3.** Select the evaluation you want to view
 
 ### Example
