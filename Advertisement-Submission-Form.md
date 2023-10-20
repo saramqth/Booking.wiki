@@ -8,14 +8,14 @@ You can use this form to **publish an Advertisement** for your event
 
 **1.** Click on the **Advertisement Submission Form**
 
-<img src="https://github.com/saramqth/Booking/blob/main/original-FD2FB95F-73F0-4E7E-A2E6-40E3C93A200D.jpeg" width="400">
+<img src="https://github.com/saramqth/Booking/assets/143931293/9c469b00-9f2b-4a97-b084-8c70680a922d" width="400">
 
 _this interface show the forms avaible to the user_
 
 
 **2.** Write the event **name**
 
-<img src="https://github.com/saramqth/Booking/blob/main/original-A09C6BD6-0591-4606-B468-CF1DCF173F7C.jpeg" width="400">
+<img src="https://github.com/saramqth/Booking/assets/143931293/6aec60e2-a4f1-46d3-bff8-2fd81654f675" width="400">
 
 _This interface shows the Advertisement Submission Form_
 
