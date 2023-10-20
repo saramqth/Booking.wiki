@@ -12,7 +12,8 @@ This page will teach the stakeholders how to **view the events content**
 
 ---> Select the event from the displayed events
 
----> Click on the "**Microphone Icon**" to search for the event by voice
+---> Click on the "**Microphone Icon**" to search for the event by voice 
+<img src="https://github.com/saramqth/Booking/blob/main/IMG_1540%202.jpg" width="30"> 
 
 **3.** Click on the **"Display"** button
 
