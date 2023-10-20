@@ -1,7 +1,7 @@
 ### Summary
 ***
 
-If you want to **request additional orders** for your booking or event, you can choose one of the **forms** to fill out
+This page explains tp the user how to **request additional orders** for their booking or event
 
 
 
@@ -30,12 +30,15 @@ If you want to **request additional orders** for your booking or event, you can 
 
 ---> If your event is **not a discussion** you can **skip** the discussion form and **choose any form** you want:
 
-|[Hospitality Form](https://github.com/saramqth/Booking/wiki/Hospitality-Form)|
-|-|
-|**[Supplies Entry and Exit Form](https://github.com/saramqth/Booking/wiki/Supplies-Entry-and-Exit-Form)**|
-|**[Adittions Form](https://github.com/saramqth/Booking/wiki/Additions-Form)**|
-|**[Volunteer Application Form](https://github.com/saramqth/Booking/wiki/Volunteer-Application-Form)**|
-|**[Advertisement Submission Form](https://github.com/saramqth/Booking/wiki/Advertisement-Submission-Form)**|
+* [Hospitality Form](https://github.com/saramqth/Booking/wiki/Hospitality-Form)
+
+* [Supplies Entry and Exit Form](https://github.com/saramqth/Booking/wiki/Supplies-Entry-and-Exit-Form)
+
+* [Adittions Form](https://github.com/saramqth/Booking/wiki/Additions-Form)
+
+* [Volunteer Application Form](https://github.com/saramqth/Booking/wiki/Volunteer-Application-Form)
+
+* [Advertisement Submission Form](https://github.com/saramqth/Booking/wiki/Advertisement-Submission-Form)
 
 
 **4.** Submit
@@ -43,7 +46,7 @@ If you want to **request additional orders** for your booking or event, you can 
 <img src="https://github.com/saramqth/Booking/blob/main/Flowchart.png" width="550">
 
 
-_this flow chart explain the process of requesting an additional orders using forms_
+_This flow chart explain the process of requesting an additional orders using forms_
 
 
 
