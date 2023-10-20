@@ -1,7 +1,7 @@
 ### Summary
 ***
 
-You can use this form to **request hospitality** for the event **attendees**
+This page explains to the users how to **request hospitality** for their event **attendees**
 
 ### Steps
 ***
@@ -21,7 +21,7 @@ _this interface show the forms avaible to the user_
 
 **1.** Click on the Hospitality Form
 
-**2.** Write the orderes for the hospitality you want: tea cups, tea leaves, water boiler, water bottles, nuts
+**2.** Write the orderes for the hospitality you want: "tea cups, tea leaves, water boiler, water bottles, nuts"
 
 **3.** Submit
 
