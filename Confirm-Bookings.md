@@ -22,8 +22,8 @@ This page will guide staff through the steps to successfully confirm user reques
 ***
 
 <div align="left">
- <a href="https://www.youtube.com/watch?v=wlgvsRuR_zM">
- <img src="https://img.youtube.com/vi/wlgvsRuR_zM/0.jpg" style="width:400%;">
+ <a href="https://www.youtube.com/watch?v=ebnItofb92U">
+ <img src="https://img.youtube.com/vi/ebnItofb92U/0.jpg" style="width:400%;">
 
 </a> </div>
 _This video explains how to confirm a reservation_
