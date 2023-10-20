@@ -24,8 +24,8 @@ On this page **stakeholders** will **choose their role** to have access to the s
 
 
 <div align="left">
- <a href="https://www.youtube.com/watch?v=wk_edkAWhLA">
- <img src="https://img.youtube.com/vi/wk_edkAWhLA/0.jpg" 
+ <a href="https://www.youtube.com/watch?v=WjqP3ydJ06E">
+ <img src="https://img.youtube.com/vi/WjqP3ydJ06E/0.jpg" 
 style="width:400%;">
 
 </a> </div>
