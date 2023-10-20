@@ -16,9 +16,12 @@ This page will teach the stakeholders how to **view the events content**
 
 **3.** Click on the **"Display"** button
 
-* Click on the "**Share Icon**" to share the content with other people >> <img src="" width="30">
+* Click on the "**Share Icon**" to share the content with other people >> <img src="https://github.com/saramqth/Booking/blob/main/IMG_1540.jpg" width="30">
 
-* Click on the "**Exit Icon**" to exit from the displayed content page >> <img src="https://github.com/saramqth/Booking/blob/main/IMG_1540.jpg" width="30">
+
+* Click on the "**Exit Icon**" to exit from the displayed content page >> <img src="
+https://github.com/saramqth/Booking/blob/main/IMG_1540%204.jpg" width="30">
+
 
 * Click on the "**File Icon**" to save the content to files >> <img src="https://github.com/saramqth/Booking/blob/main/IMG_1540%203.jpg" width="30"> 
 
