@@ -6,7 +6,7 @@ This page will teach the user how to **create a new account**
 ### Steps
 ***
 
-<img src="https://github.com/saramqth/Booking/assets/143931293/6adc2634-a7fc-4c5c-8a05-6965d4729c39" width="400">
+<img src="https://github.com/saramqth/Booking/assets/143931293/2f6ce083-0e98-4f35-be9e-128b747be2c7" width="400">
 
 _This interface shows the sing up page_
 
