@@ -9,18 +9,7 @@ You can use this form to **write all the supplies** you will need to **enter** a
 
 **1.** Click on the **Supplies Entry and Exit Form**
 
-<img src="https://github.com/saramqth/Booking/blob/main/original-5FE06F5E-851E-4169-A592-9275A59EBB50.jpeg" width="400">
-
-_this interface show the forms avaible to the user_
-
-
 **2.** Write the **event name**
-
-<img src="https://github.com/saramqth/Booking/blob/main/original-329DB275-3E4A-4063-A1E7-D8940B2E5393.jpeg" width="400">
-
-
-_this interface show the Supplies Entry and Exit Form_
-
 
 **3.** Choose the **event date**
 
@@ -37,6 +26,15 @@ _this interface show the Supplies Entry and Exit Form_
 
 
 **1.** Click on the "Supplies Entry and Exit Form"
+
+<img src="https://github.com/saramqth/Booking/assets/143931293/e6d46070-a987-4fd5-b68e-93661cb3646b" width="400">
+
+_this interface show the forms avaible to the user_
+
+<img src="https://github.com/saramqth/Booking/assets/143931293/0d68f9d2-d7c8-4016-a0d0-ec45200db6df" width="400">
+
+_this interface show the Supplies Entry and Exit Form_
+
 
 **2.** Write the event name "Essential IT for Non-IT Executives"
 
