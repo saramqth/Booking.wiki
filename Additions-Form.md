@@ -8,7 +8,7 @@ On this form, you can write any **additional requests** you want freely
 
 **1.** Click on the **Additions Form**
 
-<img src="https://github.com/saramqth/Booking/blob/main/original-37AFC5D7-D139-4AAC-BB4E-D58A32C0C22C.jpeg" width="400">
+<img src="https://github.com/saramqth/Booking/assets/143931293/bb44b794-a896-4295-9ce4-acbc9f2b56f7" width="400">
 
 _this interface show the forms avaible to the user_
 
