@@ -1,7 +1,7 @@
 ### Summary
 ***
 
-This page will teach the user how to **cancel a booking**
+This page explains to the user how to **cancel a booking**
 
 
 ### Steps
@@ -16,19 +16,19 @@ This page will teach the user how to **cancel a booking**
 ### Example
 ***
 
+**1.** Click on the **"Request Cancel Booking"** header
+
 <img src="https://github.com/saramqth/Booking/assets/143931293/b9090250-41cf-4d0c-b086-9f673c9b2922" width="400">
 
 _This interface shows the user home page_
 
 <img src="https://github.com/saramqth/Booking/assets/143884744/496a5a6a-e95d-4d95-820a-c9142113aecf.jpeg" width="400">
 
-*This is an example for canceling a booking*
+*This interface shows the page for canceling a booking*
 
-**1.** Click on the **"Request Cancel Booking"** header
+**2.** Select the event: "Body language"
 
-**2.** Select the event **"Body language"**
-
-**3.** Write the **reason** (optional)
+**3.** Write the reason (optional)
 
 **4.** Submit
 
