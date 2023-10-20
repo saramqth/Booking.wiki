@@ -6,7 +6,7 @@ This page explains to the stakeholders how to **find** and **view** a **summary*
 ###  Steps 
 ***
 
-**1.** Click on the **"About The Administration"** header in the navigation path
+**1.** Click on the **"Summary of the Administration"** header in the navigation path
 
 **2.** You will see a summary of the administration
  
