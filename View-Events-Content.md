@@ -12,17 +12,13 @@ This page will teach the stakeholders how to **view the events content**
 
 ---> Select the event from the displayed events
 
----> Click on the "**Microphone Icon**" to search for the event by voice 
-<img src="https://github.com/saramqth/Booking/blob/main/IMG_1540%202.jpg" width="30"> 
+---> Click on the "**Microphone Icon**" to search for the event by voice >> <img src="https://github.com/saramqth/Booking/blob/main/IMG_1540%202.jpg" width="30"> 
 
 **3.** Click on the **"Display"** button
 
-* Click on the "**Share Icon**" to share the content with other people
-
-* Click on the "**Exit Icon**" to exit from the displayed content page
-
-* Click on the "**File Icon**" to save the content to files
-
+* Click on the "**Share Icon**" to share the content with other people >> <img src="" width="30">
+* Click on the "**Exit Icon**" to exit from the displayed content page >> <img src="" width="30">
+* Click on the "**File Icon**" to save the content to files >> <img src="https://github.com/saramqth/Booking/blob/main/IMG_1540%203.jpg" width="30"> 
 
 
 ### Example
