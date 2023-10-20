@@ -6,31 +6,33 @@ This page will teach the user how to **book a hall**
 ### Steps
 ***
 
----> You can checks whether the desired booking time is available or not by  
+> First you can checks whether the desired booking time is available or not by `->` [View-Bookings](https://github.com/saramqth/Booking/wiki/View-Bookings) `<-` so you can decide to countinue request booking or choose an another time!
 
-**1.** Choose the hall you want to book (**only one**)
+**1.** Click on the "**Request Booking**" header in the navigation path
 
-**2.** Write the **purpose** of the booking
+**2.** Choose the hall you want to book (**only one**)
 
-**3.** Write the **date** and the **time** of your booking
+**3.** Write the **purpose** of the booking
 
-**4.** Write down your **notes** if you have any
+**4.** Write the **date** and the **time** of your booking
 
-**5.** Write your **phone number**
+**5.** Write down your **notes** if you have any
 
-**6.** Write the name of the **entity requesting the booking**
+**6.** Write your **phone number**
 
-**7.** Write your **full name**
+**7.** Write the name of the **entity requesting the booking**
 
-**8.** **Upload** the letter
+**8.** Write your **full name**
 
-**9.** **Choose** the **transportation**
+**9.** **Upload** the letter
+
+**10.** **Choose** the **transportation** tybe:
 
 ---> **internal** (without network)
 
 ---> **external** (with network)
 
-**10.** If the transportation is **external** please specify the college's location:
+**11.** If the transportation is **external** please specify the college's location:
 
 ---> Al-Abdiya headquarters
 
@@ -38,7 +40,7 @@ This page will teach the user how to **book a hall**
 
 ---> Al-Zahir headquarters
 
-**11.** Submit
+**12.** Submit
 
 ### Example
 ***
