@@ -1,7 +1,7 @@
 ### Summary
 ***
 
-This page will teach the user how to **create a new account**
+This page explains to the users and volunteers how to **create a new account**
 
 ### Steps
 ***
@@ -10,21 +10,21 @@ This page will teach the user how to **create a new account**
 
 _This interface shows the sing up page_
 
-**1.** Write your **Name**
+**1.** Write your **name**
 
-**2.** Write your **University Email** address
+**2.** Write your **university email** address
 
-**3.** Write the **Department**/ **Institution**  you are studying in or graduated from
+**3.** Write the **department**/ **institution**  you are studying in or graduated from
 
 **4.** Choose your **role** 
 
-**5.** Write your **Phone Number**
+**5.** Write your **phone number**
 
-**6.** Choose whether you are a **Student** or an **Employee**
+**6.** Choose whether you are a **student** or an **employee**
 
-**7.** Write the **Username** you want for this account
+**7.** Write the **user name** you want for this account
 
-**8.** Set a **Password**
+**8.** Set a **password**
 
 **9.** Click on the "**Create**" button
 
