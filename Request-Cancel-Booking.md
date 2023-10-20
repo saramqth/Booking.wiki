@@ -1,13 +1,13 @@
 ### Summary
 ***
 
-This page will teach the user how to **cancel a booking **
+This page will teach the user how to **cancel a booking**
 
 
 ### Steps
 ***
 
-<img src="https://github.com/saramqth/Booking/assets/143884744/e65e1400-f586-4281-8dfd-4313dffa91af.jpeg" width="400">
+<img src="https://github.com/saramqth/Booking/assets/143884744/4ac53bda-943a-43ca-b84c-97c22607ad9f.jpeg" width="400">
 
 *This smartart shows how to **cancel** your booking easily*
 
