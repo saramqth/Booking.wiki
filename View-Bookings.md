@@ -15,11 +15,11 @@ This page explains to the stakeholders how to **view the bookings** in **two way
 
 <img src="https://github.com/saramqth/Booking/assets/143931293/74682ef9-36fb-43ba-abde-7932221f88fa" width="80"> 
 
----> [Table of Bookings](https://github.com/saramqth/Booking/wiki/View-Table-of-Bookings)
+---> [Schedule](https://github.com/saramqth/Booking/wiki/View-Table-of-Bookings)
 
 <img src="https://github.com/saramqth/Booking/assets/143931293/c2f0610e-55f4-4ab9-a96a-7c2d7bb7113e" width="80">
 
----> [By Search](https://github.com/saramqth/Booking/wiki/View-Bookings-by-Search)
+---> [Search](https://github.com/saramqth/Booking/wiki/View-Bookings-by-Search)
 
 ### Example
 ***
