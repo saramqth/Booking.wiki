@@ -27,9 +27,14 @@ This page will teach the stakeholders how to **view the events content**
 ### Example
 ***
 
+<div align="left">
+ <a href="https://www.youtube.com/watch?v=Y7trkqB-JRM">
+ <img src="https://img.youtube.com/vi/Y7trkqB-JRM/0.jpg"style="width:400%;">
+
+</a> </div>
 
 
-_This video explain the process of viewing an event content_
+_This video explains the process of viewing an event content_
 
 
 ***
