@@ -84,4 +84,4 @@ We are Always Here To Help
 ***
 
 
-<-[Back](https://github.com/saramqth/Booking/wiki/Booking) | [Next](https://github.com/saramqth/Booking/wiki/About-The-Administration)->
+<-[Back](https://github.com/saramqth/Booking/wiki/Booking) | [Next](https://github.com/saramqth/Booking/wiki/Determine-User-Type)->
