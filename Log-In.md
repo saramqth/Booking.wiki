@@ -1,7 +1,7 @@
 ### Summary
 ***
 
-This page explains to the **Users** & **Volunteers** how to **login** to their account
+This page explains to the **Users** and **Volunteers** how to **login** to their account
 
 ### Steps
 ***
@@ -12,7 +12,7 @@ This page explains to the **Users** & **Volunteers** how to **login** to their a
 
 **3.** Click on the **"login"** button
 
-> If you don't have an account, click on `->` [**"Sign up"**](https://github.com/saramqth/Booking/wiki/User-Sign-Up) ``<-``
+> If you don't have an account, click on `->` [**"Sign up"**](https://github.com/saramqth/Booking/wiki/Sign-Up) ``<-``
 
 ### Example
 ***
