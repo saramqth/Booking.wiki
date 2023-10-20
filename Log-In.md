@@ -6,7 +6,7 @@ On this page the stakeholders (**Users** & **Volunteers**) will **login** to the
 ### Steps
 ***
 
-<img src="https://github.com/saramqth/Booking/assets/143931293/c33f916d-3a0d-4e1f-9d66-930ae57bcc58" width="400">
+<img src="https://github.com/saramqth/Booking/assets/143931293/13689224-6ac7-4b3e-81a3-6fb35fd67e8d" width="400">
 
 _This interface shows the login page_
 
