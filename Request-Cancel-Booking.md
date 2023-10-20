@@ -16,7 +16,9 @@ This page will teach the user how to **cancel a booking **
 ### Example
 ***
 
-<img src="https://github.com/saramqth/Booking/assets/143884744/ecd220ad-379f-464f-883d-9a0813c94f64.jpeg" width="400">
+<img src="https://github.com/saramqth/Booking/assets/143931293/b9090250-41cf-4d0c-b086-9f673c9b2922" width="400">
+
+_This interface shows the user home page_
 
 <img src="https://github.com/saramqth/Booking/assets/143884744/496a5a6a-e95d-4d95-820a-c9142113aecf.jpeg" width="400">
 
