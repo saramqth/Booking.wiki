@@ -1,15 +1,39 @@
+### Summary
+***
 
+This page will teach the stakeholders how to **view the events content**
 
+### Steps
+***
 
-
-
-
-
-
-
-
-
+**1.** Click on the **"View Events Content"** header in the navigation path
  
+**2.** Select the event you want to view its content 
+
+---> Select the event from the displayed events
+
+---> Click on the "**Microphone Icon**" to search for the event by voice
+
+**3.** Click on the **"Display"** button
+
+* Click on the "**Share Icon**" to share the content with other people
+
+* Click on the "**Exit Icon**" to exit from the displayed content page
+
+* Click on the "**File Icon**" to save the content to files
+
+
+
+### Example
+***
+
+
+
+_This video explain the process of viewing an event content_
+
+
+***
+
 We are Always Here To Help
 
 [Click here to reach out to us](mailto:bookinghalls.help@gmail.com)
