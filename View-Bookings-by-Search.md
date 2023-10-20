@@ -20,6 +20,15 @@ On this page you can search for the hall name by __"Search"__.
  you can see:
 * the date, time.
 * the name of the event.
+
+
 ***
+ 
+We are Always Here To Help
+
+[Click here to reach out to us](mailto:bookinghalls.help@gmail.com)
+
+***
+
 <-[Back](https://github.com/saramqth/Booking/wiki/View-Bookings) | [Table of Content](https://github.com/saramqth/Booking/wiki/Table-of-Content) 
 
