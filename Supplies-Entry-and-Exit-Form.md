@@ -1,7 +1,7 @@
 ### Summary
 ***
 
-You can use this form to **write all the supplies** you will need to **enter** and **exit** from the event hall
+This page explains to the user how to fill the **"Supplies Entry and Exit Form"**, You can use this form to **write all the supplies** you need to **enter** and **exit** from the event hall
 
 ### Steps
 ***
@@ -17,7 +17,7 @@ You can use this form to **write all the supplies** you will need to **enter** a
 
 **5.** Write the **hall name**
 
-**6.** Write the **order describtion** (supplies)
+**6.** Write the order describtion (**supplies**)
 
 **7.** Submit
 
@@ -36,15 +36,15 @@ _this interface show the forms avaible to the user_
 _this interface show the Supplies Entry and Exit Form_
 
 
-**2.** Write the event name "Essential IT for Non-IT Executives"
+**2.** Write the event name: "Essential IT for Non-IT Executives"
 
-**3.** Choose the event date: 17/10/2023
+**3.** Choose the event date: "3/10/2014"
 
-**4.** Write the event time: from 10 am to 12 pm
+**4.** Write the event time: "from 10 am to 12 pm"
 
-**5.** Write the hall name "Hall 201, Building A"
+**5.** Write the hall name: "Hall 201, Building A"
 
-**6.** Write the order describtion (supplies): Questionnaire papers, cards, camera
+**6.** Write the order describtion (supplies): "Questionnaire papers, cards, camera"
 
 **7.** Submit
 
