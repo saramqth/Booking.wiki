@@ -10,7 +10,7 @@
 
 1.3 [About The Administration](https://github.com/saramqth/Booking/wiki/About-The-Administration)
 
-1.4 []()
+1.4 [Booking Reference Guide](https://github.com/saramqth/Booking/wiki/Booking-Reference-Guide)
 
 ***
 
