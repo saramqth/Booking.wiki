@@ -1,6 +1,6 @@
 ###  Summary
 ***
- This page will teach the manager how to view the **Statistics** of the bookings
+ This page explains to the manager how to view the **Statistics** of the bookings
 
 ###  Steps 
 ***
