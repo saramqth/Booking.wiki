@@ -11,7 +11,7 @@ If you want to **view  Halls Assessment**, you can do it simply.
 # Example
 <img src="https://github.com/saramqth/Booking/assets/143884744/067681a5-d935-4823-910c-966f74a0a344" width="400">
 
-_This interface shows the halls evaluation page_
+_This interface shows the **Halls Assessment** page_
 
 You can choose which assessment you want.
 
