@@ -10,7 +10,7 @@ If you want to **request additional orders** for your booking or event, you can 
 
 **1.** Click on the **"Request Booking Additions"** header in the navigation path
 
-<img src="https://github.com/saramqth/Booking/blob/main/original-C10D0AD1-C0C1-4128-9742-86F6BC09A8E9.jpeg" width="400">
+<img src="https://github.com/saramqth/Booking/assets/143931293/53695f44-5080-4596-9e46-1db2b8a44486" width="400">
 
  _This interface shows the user home page_
 
