@@ -18,7 +18,8 @@ Date/Time (of the event) | Event Name
 ### Example
 ***
 
- <img src="https://github.com/saramqth/Booking/assets/143884744/e6b9d2e1-187c-4440-adaa-cab8bc329f16.jpeg" width="400">
+ <img src="https://github.com/saramqth/Booking/assets/143931293/e36760fe-b98a-4798-99a1-c69c59084576" width="400">
+_ _
 
 **1.** Write the name of the hall in the search bar: Bashrahil Hall
 
