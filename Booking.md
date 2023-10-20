@@ -6,7 +6,9 @@
 ### Software Features
 ***
 
-Infographic
+
+<img src="https://github.com/saramqth/Booking/assets/143931293/f535861a-e2fc-4e6e-a63d-8099603a65c1" width="400">
+
 
 
 ***
