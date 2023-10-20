@@ -38,7 +38,7 @@ This page explains tp the user how to **request additional orders** for their bo
 
 * [Volunteer Application Form](https://github.com/saramqth/Booking/wiki/Volunteer-Application-Form)
 
-* [Advertisement Submission Form](https://github.com/saramqth/Booking/wiki/Advertisement-Submission-Form)
+* [Advertisement Addition Form](https://github.com/saramqth/Booking/wiki/Advertisement-Submission-Form)
 
 
 **4.** Submit
