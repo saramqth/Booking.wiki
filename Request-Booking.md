@@ -45,7 +45,7 @@ This page will teach the user how to **book a hall**
 ### Example
 ***
 
-<img src="https://github.com/saramqth/Booking/blob/main/508802AA-6637-4A9E-B938-4A3D8F917F32.jpg" width="300">
+<img src="https://github.com/saramqth/Booking/blob/main/508802AA-6637-4A9E-B938-4A3D8F917F32.jpg" width="400">
 
 ***
  
