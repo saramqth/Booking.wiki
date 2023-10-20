@@ -55,5 +55,5 @@ We are Always Here To Help
 
 ***
 
-<<[Back](https://github.com/saramqth/Booking/wiki/Publishing-Event-Content) | [Table of Content](https://github.com/saramqth/Booking/wiki/Table-of-Content) 
-| [Next](https://github.com/saramqth/Booking/wiki/Confirm-Bookings)>>
+<-[Back](https://github.com/saramqth/Booking/wiki/Publish-Event-Content) | [Table of Content](https://github.com/saramqth/Booking/wiki/Table-of-Content) 
+| [Next](https://github.com/saramqth/Booking/wiki/Confirm-Bookings)->
