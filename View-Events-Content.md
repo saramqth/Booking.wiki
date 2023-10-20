@@ -16,5 +16,4 @@ We are Always Here To Help
 
 ***
 
-
-[Next](https://github.com/saramqth/Booking/wiki/Determine-User-Type)->
+<-[Back](https://github.com/saramqth/Booking/wiki/About-The-Administration) | [Table of Content](https://github.com/saramqth/Booking/wiki/Table-of-Content) | [Next](https://github.com/saramqth/Booking/wiki/Determine-User-Type)->
