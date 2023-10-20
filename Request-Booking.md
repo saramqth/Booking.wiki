@@ -1,6 +1,6 @@
 ### Summary
 ***
-This page will teach the user how to **book a hall**
+This page explains to the user how to **book a hall**
 
 
 ### Steps
@@ -26,7 +26,7 @@ This page will teach the user how to **book a hall**
 
 **9.** **Upload** the letter
 
-**10.** **Choose** the **transportation** tybe:
+**10.** Choose the **transportation** tybe:
 
 ---> **internal** (without network)
 
