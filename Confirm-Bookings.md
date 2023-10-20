@@ -10,9 +10,9 @@ This page will guide staff through the steps to successfully confirm user reques
 
 **2.** 
 
----> If the user's booking request time **dose not conflict** with other bookings times, click on the **"Confirming Icon"** next to the event you want to confirm its booking
+---> If the user's booking request time **does not conflict** with other booking times, click on the **"Confirming Icon"** next to the event you want to confirm its booking
 
----> If the user's booking request time **dose conflict** with other bookings times, click on the **"cancellation Icon"** next to the event you want to reject its booking
+---> If the user's booking request time **does conflict** with other booking times, click on the **" cancellation Icon"** next to the event you want to reject its booking
 
 
 
