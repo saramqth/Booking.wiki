@@ -68,7 +68,7 @@
 
 5.1 [Cancel Bookings](https://github.com/saramqth/Booking/wiki/Cancel-Bookings)
 
-5.2 [Statistics](https://github.com/saramqth/Booking/wiki/View-Statistics)
+5.2 [Statistics](https://github.com/saramqth/Booking/wiki/Statistics)
 
 5.3 [Evaluation](https://github.com/saramqth/Booking/wiki/view-halls-assessment)
 
