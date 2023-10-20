@@ -1,7 +1,7 @@
 ### Summary
 ***
 
-This page will guide manager through the steps to cancel the user booking 
+This page will guide the manager through the steps to cancel the user's booking 
 
 ### Steps
 ***
@@ -15,14 +15,11 @@ This page will guide manager through the steps to cancel the user booking
 ***
 
 <div align="left">
- <a href="https://www.youtube.com/watch?v=wDEI27eGuJo">
- <img src="https://img.youtube.com/vi/wDEI27eGuJo/0.jpg" style="width:400%;">
+ <a href="https://www.youtube.com/watch?v=hy4utMiR2R0">
+ <img src="https://img.youtube.com/vi/hy4utMiR2R0/0.jpg" style="width:400%;">
 
 </a> </div>
 _This video explains how to cancel a booking_
-
-
-
 
 ***
 
