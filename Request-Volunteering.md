@@ -9,14 +9,6 @@ This page teach the Volunteers how to **Volunteer** for an **event**
 
 **1.** Click on the **"Request Volunteering"** header in the navigation path
 
-<img src="https://github.com/saramqth/Booking/assets/143931293/33ea0877-2950-459e-9f30-44527cb4ee83" width="400">
-
-_This interface shows the volunteer home page_
-
-<img src="https://github.com/saramqth/Booking/assets/143931293/8f6a7c5f-81a2-4ad5-8eb0-495e79456d7e" width="400">
-
-_This interface shows the request volunteering page_
-
 **2.** Choose the **event** you want to **volunteer** in
 
 **3.** Choose the **communication way**
@@ -39,11 +31,19 @@ _This interface shows the request volunteering page_
 
 **1.** Click on the **"Request Volunteering"** header
 
+<img src="https://github.com/saramqth/Booking/assets/143931293/33ea0877-2950-459e-9f30-44527cb4ee83" width="400">
+
+_This interface shows the volunteer home page_
+
+<img src="https://github.com/saramqth/Booking/assets/143931293/e0e59a34-b898-45f9-a0a8-e991c83272dd" width="400">
+
+_This interface shows the request volunteering page_
+
 **2.** Choose the event: "Sign language"
 
-**3.** Choose "Email"
+**3.** Choose "Phone number"
 
-**4.** Write your email address: "s444006581@st.uqu.edu.sa"
+**4.** Write your phone number: +966 "554433221"
 
 **5.** Submit
 
