@@ -1,18 +1,18 @@
 ### Summary
 ***
 
-On this page **stakeholders** will **choose their role** to have access to the services they need.
+This page explains to the **stakeholders** how to **choose their role** to have access to the services they need.
 
 ### Steps
 ***
 
-**1.** Go to the **"User Type"** page from the navigation path
+**1.** Click on the **"User Type"** header in the navigation path
 
 **2.** Determine the user type:
 
----> If you are from the staff click on (**Staff**)
+---> If you are a staff click on (**Staff**)
 
----> If you are the manager click on (**Manager**)
+---> If you are a manager click on (**Manager**)
 
 ---> If you are a user click on (**User**)
 
