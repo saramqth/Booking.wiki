@@ -36,8 +36,8 @@ This page will teach the user how to **evaluate the halls**
 
 **1.** Click on the **"Halls Evaluation"** header
 
-<img src="https://github.com/saramqth/Booking/assets/143884744/02164b41-d621-4beb-b589-ab37572bab17" width="400">
- 
+<img src="https://github.com/saramqth/Booking/assets/143931293/605a32de-1ea0-4aba-ac40-a9a92f9c3d45" width="400">
+
 _This interface shows the halls evaluation page_
 
 **2.** Select the name of the hall: "Hall 103, Buliding A"
