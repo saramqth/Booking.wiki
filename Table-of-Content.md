@@ -20,7 +20,7 @@
 
 2.1 [Log In](https://github.com/saramqth/Booking/wiki/Log-In)
 
-2.2 [Halls Evaluation](https://github.com/saramqth/Booking/wiki/Halls-Assessment)
+2.2 [Halls Evaluation](https://github.com/saramqth/Booking/wiki/Halls-Evaluation)
 
 2.3 [View Bookings](https://github.com/saramqth/Booking/wiki/View-Bookings)
 
