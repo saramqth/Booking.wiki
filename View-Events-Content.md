@@ -1,7 +1,7 @@
 ### Summary
 ***
 
-This page will teach the stakeholders how to **view the events content**
+This page explains to the stakeholders how to **view the events content**
 
 ### Steps
 ***
