@@ -1,7 +1,7 @@
 ### Summary
 ***
 
-On this page you can **view the bookings** in **two ways**
+This page explains to the stakeholders how to **view the bookings** in **two ways**
 
 
 
@@ -24,7 +24,7 @@ On this page you can **view the bookings** in **two ways**
 ### Example
 ***
 
-**1.** Click on **"View Bookings"** 
+**1.** Click on **"View Bookings"** header
 
 <img src="https://github.com/saramqth/Booking/assets/143931293/6d525eaa-53d7-4619-974a-087313302890" width="400">
 
