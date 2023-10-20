@@ -5,14 +5,15 @@
 ###  Steps 
 ***
 
-<img src="https://github.com/saramqth/Booking/assets/143884744/23f8c897-629d-42f4-a0e7-69be299c4629.jpeg" width="400">
+<img src="https://github.com/saramqth/Booking/assets/143884744/4728433b-c146-4771-ab86-b3ea8dfefb04.jpeg" width="400">
 
 _This smartart explain the proccese of viewing statistics_
+
 
 ###  Example 
 ***
 
-**1.** Click on the "Statistics" header in the navigation path
+**1.** Click on the **"Statistics"** header in the navigation path
 
 <img src="https://github.com/saramqth/Booking/assets/143931293/d5a9a664-66bc-4caf-b755-4ba6e342dae5" width="400">
 
