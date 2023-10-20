@@ -7,7 +7,8 @@
 ***
 
 
-<img src="https://github.com/saramqth/Booking/assets/143931293/f535861a-e2fc-4e6e-a63d-8099603a65c1" width="550">
+<img src="https://github.com/saramqth/Booking/assets/143931293/758d0e9b-7037-42e8-b9ad-7d703129f874" width="550">
+
 
 _This infographic displays all the features (tasks) the software provides_
 
