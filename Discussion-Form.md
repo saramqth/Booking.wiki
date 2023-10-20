@@ -38,5 +38,12 @@ _this interface show the forms avaible to the user_
 
 **3.** Submit
 
+***
+ 
+We are Always Here To Help
+
+[Click here to reach out to us](mailto:bookinghalls.help@gmail.com)
+
+***
 
 <<[Back](https://github.com/saramqth/Booking/wiki/Request-Booking-Adittions)
