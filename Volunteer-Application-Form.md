@@ -1,7 +1,7 @@
 ### Summary
 ***
 
-You can use this form to **request volunteers** for your event 
+This page explains to the user how to **request volunteers** for their event 
 
 ### Steps
 ***
@@ -31,13 +31,13 @@ _this interface show the forms avaible to the user_
 
 _this interface show the Volunteer Application Form_
 
-**2.** Write the event name "Essential IT for Non-IT Executives"
+**2.** Write the event name: "Essential IT for Non-IT Executives"
 
-**3.** Choose the event date: 17/10/2023
+**3.** Choose the event date: "17/10/2023"
 
-**4.** Write the event time: from 10 am to 12 pm
+**4.** Write the event time: "from 10 am to 12 pm"
 
-**5.** Write the number of volunteers you want: 8
+**5.** Write the number of volunteers you want: "8"
 
 **6.** Submit
 
