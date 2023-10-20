@@ -28,7 +28,7 @@
 
 2.5 [Request Cancel Booking](https://github.com/saramqth/Booking/wiki/Request-Cancel-Booking)
 
-2.6 [Request Booking Adittions](https://github.com/saramqth/Booking/wiki/Request-Booking-Adittions)
+2.6 [Request Booking Adittions](https://github.com/saramqth/Booking/wiki/Request-Booking-Additions)
 
 2.7 [Publshing Content](https://github.com/saramqth/Booking/wiki/Publishing-Event-Content)
 
