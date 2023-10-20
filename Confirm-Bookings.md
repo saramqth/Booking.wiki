@@ -1,7 +1,7 @@
 ### Summary
 ***
 
-This page will guide staff through the steps to successfully confirm user requests for booking
+This page will guide staff through the steps to successfully confirm users requests for booking
 
 ### Steps
 ***
