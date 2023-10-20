@@ -14,7 +14,7 @@ _This smartart explain the proccese of viewing statistics_
 
 **1.** Click on the "Statistics" header in the navigation path
 
-<img src="https://github.com/saramqth/Booking/assets/143884744/45d5e30d-cf14-4d31-9314-da9af9898df5.jpeg" width="400">
+<img src="https://github.com/saramqth/Booking/assets/143931293/d5a9a664-66bc-4caf-b755-4ba6e342dae5" width="400">
 
 _This interface shows the manager home page_
 
