@@ -21,5 +21,5 @@ On this page you can search for the hall name by __"Search"__.
 * the date, time.
 * the name of the event.
 ***
-<-[Back]() | [Table of Content](https://github.com/saramqth/Booking/wiki/Table-of-Content) 
- | [Next]()->
+<-[Back](https://github.com/saramqth/Booking/wiki/View-Bookings) | [Table of Content](https://github.com/saramqth/Booking/wiki/Table-of-Content) 
+
