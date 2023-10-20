@@ -27,7 +27,7 @@ This page will teach the user how **publish the content** of their event
 _This interface shows the user home page_
 
 
-<img src="https://github.com/saramqth/Booking/assets/143931293/6cfbef32-ae44-42db-af96-d7afb5a788af" width="400">
+<img src="https://github.com/saramqth/Booking/assets/143931293/d774469b-3a7f-49a4-8f38-a9c31656c9b0" width="400">
 
 _This interface shows the publishing event content page_
 
