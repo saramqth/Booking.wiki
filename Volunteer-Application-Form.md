@@ -8,17 +8,7 @@ You can use this form to **request volunteers** for your event
 
 **1.** Click on the **Volunteer Application Form**
 
-<img src="https://github.com/saramqth/Booking/blob/main/original-457362B8-EE06-45C3-BC27-AEE327CC5416.jpeg" width="400">
-
-_this interface show the forms avaible to the user_
-
-
 **2.** Write the event **name**
-
-<img src="https://github.com/saramqth/Booking/blob/main/original-0D124E8F-832C-4053-911D-392CDCB6E745.jpeg" width="400">
-
-_this interface show the Volunteer Application Form_
-
 
 **3.** Choose the event **date**
 
@@ -32,6 +22,14 @@ _this interface show the Volunteer Application Form_
 ***
 
 **1.** Click on the Volunteer Application Form
+
+<img src="https://github.com/saramqth/Booking/assets/143931293/792043e6-36c9-4061-a13d-e52ac44372cf" width="400">
+
+_this interface show the forms avaible to the user_
+
+<img src="https://github.com/saramqth/Booking/assets/143931293/bd50e3ef-0b5f-4485-8a16-194b4bd8827a" width="400">
+
+_this interface show the Volunteer Application Form_
 
 **2.** Write the event name "Essential IT for Non-IT Executives"
 
