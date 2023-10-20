@@ -1,26 +1,35 @@
 ### Summary
 ***
 
-On this page you can search for the hall name by __"Search"__.
+On this page, we will teach the user how to view bookings by **search** 
 
 ### Steps 
 ***
 
 
-1. click **View Bookings by Search**. 
-2. write the name of the event in the rectangle.
+**1.** Write the name of the hall in the search bar
+
+**2.** You can see the bookings in tables
+
+Date/Time (of the event) | Event Name
+-|-
+
  
 ### Example
 ***
 
  <img src="https://github.com/saramqth/Booking/assets/143884744/e6b9d2e1-187c-4440-adaa-cab8bc329f16.jpeg" width="400">
 
-*choose **View Bookings by Search** to view the resrvation then write in the rectangle bellow*
+**1.** Write the name of the hall in the search bar: Bashrahil Hall
 
- you can see:
-* the date, time.
-* the name of the event.
+**2.** You can see:
 
+Date/Time (of the event) | Event Name
+-|-
+Sunday 20-3-1441 (3-4) | (ترجميه لنا يا دكتورة)
+Sunday 20-3-1441 (3-4) | Introduction to java
+
+_This table displays the halls bookings_
 
 ***
  
