@@ -20,7 +20,7 @@
 
 2.1 [Log In](https://github.com/saramqth/Booking/wiki/Log-In)
 
-2.2 [Halls Assessment](https://github.com/saramqth/Booking/wiki/Halls-Assessment)
+2.2 [Halls Evaluation](https://github.com/saramqth/Booking/wiki/Halls-Assessment)
 
 2.3 [View Bookings](https://github.com/saramqth/Booking/wiki/View-Bookings)
 
@@ -42,7 +42,7 @@
 
 3.1 [Log In](https://github.com/saramqth/Booking/wiki/Log-In)
 
-3.2 [Halls Assessment](https://github.com/saramqth/Booking/wiki/Halls-Assessment)
+3.2 [Halls Evaluation](https://github.com/saramqth/Booking/wiki/Halls-Assessment)
 
 3.3 [Request Volunteering](https://github.com/saramqth/Booking/wiki/Request-Volunteering)
 
@@ -56,7 +56,7 @@
 
 4.1 [View Bookings](https://github.com/saramqth/Booking/wiki/View-Bookings)
 
-4.2 [Confirming Bookings](https://github.com/saramqth/Booking/wiki/Confirm-Bookings)
+4.2 [Confirm Bookings](https://github.com/saramqth/Booking/wiki/Confirm-Bookings)
 
 
 
@@ -70,7 +70,7 @@
 
 5.2 [Statistics](https://github.com/saramqth/Booking/wiki/View-Statistics)
 
-5.3 [Assessments](https://github.com/saramqth/Booking/wiki/view-halls-assessment)
+5.3 [Evaluation](https://github.com/saramqth/Booking/wiki/view-halls-assessment)
 
 5.4 [View Bookings](https://github.com/saramqth/Booking/wiki/View-Bookings)
 
