@@ -4,8 +4,7 @@
 
 ###  Steps 
 ***
-
-<img src="https://github.com/saramqth/Booking/assets/143884744/4728433b-c146-4771-ab86-b3ea8dfefb04.jpeg" width="400">
+<img src="https://github.com/saramqth/Booking/assets/143884744/bf510000-b805-47d4-92b6-f3ad9cadbac2.jpeg" width="400">
 
 _This smartart explain the proccese of viewing statistics_
 
