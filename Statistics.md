@@ -18,6 +18,8 @@ _This smartart explain the proccese of viewing statistics_
 
 _This interface shows the manager home page_
 
+**2.**
+
 <img src="https://github.com/saramqth/Booking/assets/143884744/6067ee99-3851-4986-8972-ee12003fe364.jpeg" width="400">
 
 _This interface shows the statistics page_
