@@ -1,7 +1,7 @@
 ### Summary
 ***
 
-On this form, you can write any **additional requests** you want freely
+This page explains to the user how to request any **additional orders** they want freely
 
 ### Steps
 ***
@@ -12,7 +12,7 @@ On this form, you can write any **additional requests** you want freely
 
 _this interface show the forms avaible to the user_
 
-**2.** Write your requests in detail
+**2.** Write your order in detail
 
 **3.** Submit
 
@@ -21,7 +21,7 @@ _this interface show the forms avaible to the user_
 
 **1.** Click on the Additions Form
 
-**2.** Write your requests in detail: "the hall's display screen is damaged, and i want it to be fixed befor the event"
+**2.** Write your order in detail: "the hall's display screen is damaged, and i want it to be fixed befor the event"
 
 **3.** Submit
 
