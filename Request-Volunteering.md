@@ -1,7 +1,7 @@
 ### Summary
 ***
 
-This page teach the Volunteers how to **Volunteer** for an **event** 
+This page explains to the Volunteers how to **Volunteer** for an **event** 
 
 
 ### Steps
