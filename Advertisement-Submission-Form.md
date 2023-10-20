@@ -13,11 +13,12 @@ You can use this form to **publish an Advertisement** for your event
 _this interface show the forms avaible to the user_
 
 
-**2.** Write the event **name**
 
 <img src="https://github.com/saramqth/Booking/assets/143931293/6aec60e2-a4f1-46d3-bff8-2fd81654f675" width="400">
 
 _This interface shows the Advertisement Submission Form_
+
+**2.** Write the event **name**
 
 **3.** Choose the event **date**
 
