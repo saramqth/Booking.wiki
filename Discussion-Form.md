@@ -1,7 +1,7 @@
 ### Summary
 ***
 
-In this form, you will fill a **pledge** for your **discussion**
+This page explains to the users how to fill the **pledge** of their **discussion**
 
 ### Steps
 ***
@@ -13,7 +13,7 @@ In this form, you will fill a **pledge** for your **discussion**
 _this interface show the forms avaible to the user_
 
 
-**2.** Fill in the pledge form
+**2.** Fill in the pledge: 
 * Name
 * ID Number
 * Track
@@ -29,12 +29,12 @@ _this interface show the forms avaible to the user_
 
 **1.** Click on the Discussion Form
 
-**2.** Fill in the pledge form: 
+**2.** Fill in the pledge: 
 * Sara Alqethami
 * 444000754
 * Artificial Intelligence
 * Digital Twin
-* Dr. Ashouaq Maghrby, Dr. Hana Alghamdi, Dr. Amal Alshahrani
+* Dr. Ashouaq Maghraby, Dr. Hana Alghamdi, Dr. Amal Alshahrani
 
 **3.** Submit
 
