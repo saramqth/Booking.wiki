@@ -1,7 +1,7 @@
 ### Summary
 ***
 
-On this page you can search for the hall name by __"search"__.
+On this page you can search for the hall name by __"Search"__.
 
 ### Steps 
 ***
