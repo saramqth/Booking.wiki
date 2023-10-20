@@ -1,16 +1,16 @@
 ### Summary
 ***
 
-On this page the stakeholders (**Users** & **Volunteers**) will **login** to their account
+This page explains to the **Users** & **Volunteers** how to **login** to their account
 
 ### Steps
 ***
 
-**1.** write the **User Name** you previously set
+**1.** Write the **user name** you previously set
  
-**2.** write the **Password** for this account
+**2.** Write the **password** for this account
 
-**3.** Click on the **"Login"** button
+**3.** Click on the **"login"** button
 
 > If you don't have an account, click on `->` [**"Sign up"**](https://github.com/saramqth/Booking/wiki/User-Sign-Up) ``<-``
 
@@ -21,11 +21,11 @@ On this page the stakeholders (**Users** & **Volunteers**) will **login** to the
 
 _This interface shows the login page_
 
-**1.** write the User name **"Fidaa"**
+**1.** write the User name: "Fidaa"
 
-**2.** write the Password **"uqu2023"**
+**2.** write the Password: "uqu2023"
 
-**3.** Click **"Login"**
+**3.** Click "login"
 
 ***
 
