@@ -1,6 +1,6 @@
 ### Summary
 ***
-This page will teach the user how **publish the content** of their event
+This page explains to the users how to **publish the content** of their event
 
 
 ###  Steps
