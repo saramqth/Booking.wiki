@@ -1,7 +1,7 @@
 ### Summary
 ***
 
-You can use this form to **publish an Advertisement** for your event
+This page explains to the users how to **publish an Advertisement** for their event
 
 ### Steps
 ***
@@ -32,9 +32,9 @@ _This interface shows the Advertisement Submission Form_
 
 **1.** Click on the Advertisement Submission Form
 
-**2.** Write the event name "Essential IT for Non-IT Executives"
+**2.** Write the event name: "Essential IT for Non-IT Executives"
 
-**3.** Choose the event date: 17/10/2023
+**3.** Choose the event date: "17/10/2023"
 
 **4.** Upload the advertisement
 
