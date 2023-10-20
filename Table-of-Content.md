@@ -30,7 +30,7 @@
 
 2.6 [Request Booking Additions](https://github.com/saramqth/Booking/wiki/Request-Booking-Additions)
 
-2.7 [Publshing Content](https://github.com/saramqth/Booking/wiki/Publishing-Event-Content)
+2.7 [Publshing Content](https://github.com/saramqth/Booking/wiki/Publish-Event-Content)
 
 
 
@@ -70,7 +70,7 @@
 
 5.2 [Statistics](https://github.com/saramqth/Booking/wiki/Statistics)
 
-5.3 [Evaluation](https://github.com/saramqth/Booking/wiki/Evaluations)
+5.3 [Evaluations](https://github.com/saramqth/Booking/wiki/Evaluations)
 
 5.4 [View Bookings](https://github.com/saramqth/Booking/wiki/View-Bookings)
 
