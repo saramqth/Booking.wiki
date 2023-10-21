@@ -21,9 +21,9 @@ This page explains to the **Users** and **Volunteers** how to **Login** to their
 
 _This interface shows the login page_
 
-**1.** write the User name: "Fidaa"
+**1.** Write the User name: "Fidaa"
 
-**2.** write the Password: "uqu2023"
+**2.** Write the Password: "uqu2023"
 
 **3.** Click "Login"
 
