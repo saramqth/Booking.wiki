@@ -1,7 +1,7 @@
 ### Summary
 ***
 
-This page explains tp the user how to **request additional orders** for their booking or event
+This page explains to the user how to **request additional orders** for their booking or event
 
 
 
