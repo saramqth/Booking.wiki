@@ -46,7 +46,7 @@ This page explains to the user how to **request additional orders** for their bo
 <img src="https://github.com/saramqth/Booking/blob/main/Flowchart.png" width="550">
 
 
-_This flow chart explain the process of requesting an additional orders using forms_
+_This flow chart explains the process of requesting an additional order using the forms_
 
 
 
