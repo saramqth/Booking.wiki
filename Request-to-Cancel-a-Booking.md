@@ -22,7 +22,7 @@ This page explains to the user how to **cancel a booking**
 
 _This interface shows the user home page_
 
-<img src="https://github.com/saramqth/Booking/assets/143884744/496a5a6a-e95d-4d95-820a-c9142113aecf.jpeg" width="400">
+<img src="https://github.com/saramqth/Booking/assets/143931293/f23b12d0-5f26-418b-98b4-283d8d1e3167" width="400">
 
 *This interface shows the page for canceling a booking*
 
