@@ -69,5 +69,5 @@ We are Always Here To Help
 
 ***
 
-<-[Back](https://github.com/saramqth/Booking/wiki/Request-Cancel-Booking) | [Table of Content](https://github.com/saramqth/Booking/wiki/Table-of-Content) 
+<-[Back](https://github.com/saramqth/Booking/wiki/Request-to-Cancel-a-Booking) | [Table of Content](https://github.com/saramqth/Booking/wiki/Table-of-Content) 
 | [Next](https://github.com/saramqth/Booking/wiki/Publish-Event-Content)->
