@@ -19,7 +19,7 @@ This page explains to the user how to **request additional orders** for their bo
 
 <img src="https://github.com/saramqth/Booking/blob/main/original-A68334F1-852F-4D6E-878F-1A7C77960E05.jpeg" width="400">
 
- _This interface show all the forms that user can use to request additional orders._
+ _This interface shows all the forms that user can use to request additional orders._
 
 
 
