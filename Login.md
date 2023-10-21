@@ -1,16 +1,16 @@
 ### Summary
 ***
 
-This page explains to the **Users** and **Volunteers** how to **login** to their account
+This page explains to the **Users** and **Volunteers** how to **Login** to their account
 
 ### Steps
 ***
 
-**1.** Write the **user name** you previously set
+**1.** Write the **User Name** you previously set
  
-**2.** Write the **password** for this account
+**2.** Write the **Password** for this account
 
-**3.** Click on the **"login"** button
+**3.** Click on the **"Login"** button
 
 > If you don't have an account, click on `->` [**Sign up**](https://github.com/saramqth/Booking/wiki/Sign-Up) ``<-``
 
@@ -25,7 +25,7 @@ _This interface shows the login page_
 
 **2.** write the Password: "uqu2023"
 
-**3.** Click "login"
+**3.** Click "Login"
 
 ***
 
