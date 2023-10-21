@@ -18,7 +18,7 @@
 
 ***
 
-2.1 [Login](https://github.com/saramqth/Booking/wiki/Log-In)
+2.1 [Login](https://github.com/saramqth/Booking/wiki/Login)
 
 2.2 [Halls Evaluation](https://github.com/saramqth/Booking/wiki/Halls-Evaluation)
 
@@ -40,7 +40,7 @@
 
 ***
 
-3.1 [Login](https://github.com/saramqth/Booking/wiki/Log-In)
+3.1 [Login](https://github.com/saramqth/Booking/wiki/Login)
 
 3.2 [Halls Evaluation](https://github.com/saramqth/Booking/wiki/Halls-Evaluation)
 
