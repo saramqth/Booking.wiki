@@ -23,7 +23,7 @@ This page explains to the stakeholders how to **view the events content**
 https://github.com/saramqth/Booking/blob/main/IMG_1540%204.jpg" width="30">
 
 
-* Click on the "**File Icon**" to save the content to files  <img src="https://github.com/saramqth/Booking/blob/main/IMG_1540%203.jpg" width="30"> 
+* Click on the "**File Icon**" to save the content files  <img src="https://github.com/saramqth/Booking/blob/main/IMG_1540%203.jpg" width="30"> 
 
 
 ### Example
