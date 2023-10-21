@@ -25,7 +25,7 @@ _This interface shows the manager home page_
 _This interface shows the statistics page_
 
 
-This is what you will see in the page:
+This is what you will see on the page:
 
 * Number of the bookings 156
 * Percentage of courses 35%
