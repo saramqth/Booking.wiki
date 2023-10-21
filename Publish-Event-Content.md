@@ -33,7 +33,7 @@ _This interface shows the publishing event content page_
 
 **2.** Select the File: "Sign_Language.pdf"
 
-**3.** Press the "upload file" button
+**3.** Press the "Upload File" button
 
 **4.** Wait until it becomes **100%**
 
