@@ -6,7 +6,7 @@ This page explains to the user how to **book a hall**
 ### Steps
 ***
 
-> First you can checks whether the desired booking time is available or not by `->` [View-Bookings](https://github.com/saramqth/Booking/wiki/View-Bookings) `<-` so you can decide to countinue request booking or choose an another time!
+> First you can check whether the desired booking time is available or not by `->` [View-Bookings](https://github.com/saramqth/Booking/wiki/View-Bookings) `<-` so you can decide to continue to request booking or choose an another time!
 
 **1.** Click on the "**Request Booking**" header in the navigation path
 
@@ -26,7 +26,7 @@ This page explains to the user how to **book a hall**
 
 **9.** **Upload** the letter
 
-**10.** Choose the **transportation** tybe:
+**10.** Choose the **transportation** type:
 
 ---> **internal** (without network)
 
