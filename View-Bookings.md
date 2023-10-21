@@ -36,7 +36,7 @@ _This interface shows the user home page_
 
 _This interface shows the view bookings page_
 
----> Table of Bookings
+---> Schedule
 
 ---> By Search
 
