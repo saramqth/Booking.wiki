@@ -1,7 +1,7 @@
 ###  Summary 
 ***
 
-This page explains to the stakeholders how to **find** and **view** a **summary** of the **general administration for services and facilities** in the univirsty.
+This page explains to the stakeholders how to **find** and **view** a **summary** of the **general administration services and facilities** in the university. 
 
 ###  Steps 
 ***
