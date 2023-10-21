@@ -10,13 +10,13 @@ This page explains to the **stakeholders** how to **choose their role** to have 
 
 **2.** Determine the user type:
 
----> If you are a staff click on (**Staff**)
+---> If you are a staff, click on (**Staff**)
 
----> If you are a manager click on (**Manager**)
+---> If you are a manager, click on (**Manager**)
 
----> If you are a user click on (**User**)
+---> If you are a user, click on (**User**)
 
----> If you are a volunteer click on (**Volunteer**)
+---> If you are a volunteer, click on (**Volunteer**)
 
 
 ### Example
