@@ -1,7 +1,7 @@
 ### Summary
 ***
 
-This page explain to the user how to **evaluate the halls**
+This page explains to the user how to **evaluate the halls**
 
 
 ###  Steps 
