@@ -19,9 +19,9 @@ This page explains to the Volunteers how to **Volunteer** for an **event**
 
 **4.** 
 
----> If you choose "**Email**" then enter your email address
+---> If you choose "**Email**", then enter your email address
 
----> If you choose "**Phone Number**" then enter your phone number
+---> If you choose "**Phone Number**", then enter your phone number
 
 **5.** Submit
 
