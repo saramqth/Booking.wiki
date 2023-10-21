@@ -9,7 +9,7 @@ This page explains to the user how to **cancel a booking**
 
 <img src="https://github.com/saramqth/Booking/assets/143884744/4ac53bda-943a-43ca-b84c-97c22607ad9f.jpeg" width="400">
 
-*This smartart shows how to **cancel** your booking easily*
+*This SmartArt shows how to **cancel** your booking easily*
 
 
 
