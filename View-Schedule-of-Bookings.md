@@ -6,7 +6,7 @@ This page explains to the stakeholders how to view **Schedule of Bookings**
 ###  Steps 
 ***
 
-**1.** After cliking **"Schedule"** you can see the schedule of bookings that contains:
+**1.** After clicking **"Schedule"** you can see the schedule of bookings that contains:
 
 Name of the Hall| Days of the week (Date)
 -|-
