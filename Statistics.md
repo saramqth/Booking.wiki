@@ -6,7 +6,7 @@
 ***
 <img src="https://github.com/saramqth/Booking/assets/143884744/bf510000-b805-47d4-92b6-f3ad9cadbac2.jpeg" width="400">
 
-_This smartart explain the proccese of viewing statistics_
+_This SmartArt explain the proccese of viewing statistics_
 
 
 ###  Example 
