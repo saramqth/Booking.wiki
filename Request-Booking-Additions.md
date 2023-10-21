@@ -34,7 +34,7 @@ This page explains to the user how to **request additional orders** for their bo
 
 * [Supplies Entry and Exit Form](https://github.com/saramqth/Booking/wiki/Supplies-Entry-and-Exit-Form)
 
-* [Adittions Form](https://github.com/saramqth/Booking/wiki/Additions-Form)
+* [Additions Form](https://github.com/saramqth/Booking/wiki/Additions-Form)
 
 * [Volunteer Application Form](https://github.com/saramqth/Booking/wiki/Volunteer-Application-Form)
 
