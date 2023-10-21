@@ -12,7 +12,7 @@ This page explains to the **Users** and **Volunteers** how to **login** to their
 
 **3.** Click on the **"login"** button
 
-> If you don't have an account, click on `->` [**"Sign up"**](https://github.com/saramqth/Booking/wiki/Sign-Up) ``<-``
+> If you don't have an account, click on `->` [**Sign up**](https://github.com/saramqth/Booking/wiki/Sign-Up) ``<-``
 
 ### Example
 ***
