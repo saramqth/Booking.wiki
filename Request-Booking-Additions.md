@@ -26,9 +26,9 @@ This page explains tp the user how to **request additional orders** for their bo
 
 **3.**
 
----> If your event is a **discussion** you must fill out the **pledge** in the `->` **[Discussion Form](https://github.com/saramqth/Booking/wiki/Discussion-Form)** `<-`  and then you can use any of the requsting forms you need if you want to
+---> If your event is a **discussion**, you must fill out the **pledge** in the `->` **[Discussion Form](https://github.com/saramqth/Booking/wiki/Discussion-Form)** `<-`,  and then you can use any of the requsting forms you need, if you want to
 
----> If your event is **not a discussion** you can **skip** the discussion form and **choose any form** you want:
+---> If your event is **not a discussion**, you can **skip** the discussion form and **choose any form** you want:
 
 * [Hospitality Form](https://github.com/saramqth/Booking/wiki/Hospitality-Form)
 
